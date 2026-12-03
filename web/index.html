@@ -66,6 +66,22 @@
         <h2>回放时间线</h2>
         <pre id="replay-output" class="replay-output">点击上方回放按钮，结果来自 GET /api/replay。</pre>
       </section>
+
+      <section class="card" id="paper-card">
+        <h2>晚班纸样检测 · 仓台看板（谁占槽 / 谁真入格 / 每张单去向）</h2>
+        <p class="muted">
+          复用旧台甲/乙柜有效代次与具名实收回条；资源站按“实际柜接受＋送达时刻＋回条仪器号”匹配表与标片，
+          纸样室凭当拍观测给出 实办入格 / 欠检 / 补测 / 待补位。晚班无当拍适用校准不得沿用早班刻度发入格联。
+        </p>
+        <div class="replay-actions">
+          <button class="primary" data-paper-run>运行晚班纸样剧本（含全部断言）</button>
+          <button data-paper-refresh>刷新仓台看板</button>
+          <a class="mini button-like" href="/api/paper/board" target="_blank">查看 board JSON</a>
+        </div>
+        <div id="paper-board" class="paper-board">
+          <p class="muted">点击“运行晚班纸样剧本”落库并渲染，或“刷新仓台看板”读取 GET /api/paper/board。</p>
+        </div>
+      </section>
     </main>
 
     <script src="/app.js"></script>

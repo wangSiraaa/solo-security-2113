@@ -13,6 +13,8 @@ from urllib.parse import parse_qs, urlparse
 
 from .engine import Engine
 from .errors import DrillError
+from .paper import PaperFlow
+from .paper_scenario import run_paper_on_flow
 from .planner import apply_selected_boundary, build_plan
 from .scenario import run_branch, run_empty_walkthrough, run_old_plan
 from .store import Store
@@ -21,6 +23,8 @@ WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 
 
 def create_handler(engine: Engine):
+    paper_flow = PaperFlow(engine.store, engine)
+
     class DrillHandler(BaseHTTPRequestHandler):
         server_version = "HandbackDrill/1.0"
 
@@ -100,6 +104,35 @@ def create_handler(engine: Engine):
                     self._send_json({"ok": True, "orders": engine.list_orders()})
                 elif path == "/api/todos":
                     self._send_json({"ok": True, "todos": engine.todos(open_only=False)})
+                elif path == "/api/paper/board":
+                    beat = int(query["beat"][0]) if "beat" in query else None
+                    self._send_json({"ok": True, "board": paper_flow.warehouse_board(beat)})
+                elif path == "/api/paper/state":
+                    self._send_json(
+                        {
+                            "ok": True,
+                            "paper": {
+                                "benches": [dict(r) for r in engine.store.query_all("SELECT * FROM pd_benches ORDER BY id")],
+                                "cabinet_bench": [dict(r) for r in engine.store.query_all("SELECT * FROM pd_cabinet_bench")],
+                                "instruments": paper_flow.list_instruments(),
+                                "receipts": paper_flow.list_receipts(),
+                                "strips": [dict(r) for r in engine.store.query_all("SELECT * FROM pd_strips ORDER BY id")],
+                                "cells": [dict(r) for r in engine.store.query_all("SELECT * FROM pd_cells ORDER BY kind, id")],
+                                "bookings": [dict(r) for r in engine.store.query_all("SELECT * FROM pd_bookings ORDER BY id")],
+                                "slot_occupancy": paper_flow.slot_occupants(),
+                                "matches": paper_flow.list_matches(),
+                                "orders": paper_flow.list_orders(),
+                                "placements": paper_flow.list_placements(),
+                                "todos": paper_flow.list_todos(),
+                            },
+                        }
+                    )
+                elif path == "/api/paper/orders":
+                    self._send_json({"ok": True, "orders": paper_flow.list_orders()})
+                elif path == "/api/paper/todos":
+                    self._send_json({"ok": True, "todos": paper_flow.list_todos()})
+                elif m := re.fullmatch(r"/api/paper/orders/([^/]+)", path):
+                    self._send_json({"ok": True, "order": paper_flow.get_order(m.group(1))})
                 elif path == "/api/replay":
                     case = query.get("case", ["reconnect"])[0]
                     self._send_json(self._replay(case, query.get("late_ack", ["0"])[0] in ("1", "true", "yes")))
@@ -181,6 +214,46 @@ def create_handler(engine: Engine):
                 route = body.get("route", "new")
                 return engine.set_route(code, online, route), 200
 
+            # ---------- 晚班纸样检测作业台（档案保护室/资源站/纸样室） ----------
+            if path == "/api/paper/reset":
+                return paper_flow.reset_paper(), 200
+            if path == "/api/paper/scenario/run":
+                return run_paper_on_flow(paper_flow), 200
+            if path == "/api/paper/benches":
+                return {"ok": True, "bench": paper_flow.register_bench(body)}, 201
+            if path == "/api/paper/cells":
+                return {"ok": True, "cell": paper_flow.register_cell(body)}, 201
+            if m := re.fullmatch(r"/api/paper/cells/([^/]+)/status", path):
+                return {"ok": True, "cell": paper_flow.set_cell_status(
+                    m.group(1), body.get("status", "free"), body.get("note", ""))}, 200
+            if path == "/api/paper/instruments":
+                return {"ok": True, "instrument": paper_flow.register_instrument(body)}, 201
+            if path == "/api/paper/receipts":
+                return {"ok": True, "receipt": paper_flow.register_receipt(body)}, 201
+            if path == "/api/paper/strips":
+                return {"ok": True, "strip": paper_flow.register_strip(body)}, 201
+            if path == "/api/paper/bookings":
+                return {"ok": True, "booking": paper_flow.create_booking(body)}, 201
+            if m := re.fullmatch(r"/api/paper/bookings/([^/]+)/postpone", path):
+                return {"ok": True, "booking": paper_flow.postpone_booking(
+                    m.group(1), int(body["to_beat"]), body.get("reason", ""))}, 200
+            if path == "/api/paper/slots/reserve":
+                return {"ok": True, "occupancy": paper_flow.reserve_slot(
+                    body.get("bench_id", "BENCH-01"), int(body["beat"]),
+                    body.get("occupant_kind", "meter_calibration"), body["occupant_id"],
+                    order_id=body.get("order_id"), booking_id=body.get("booking_id"),
+                    occupancy_id=body.get("occupancy_id"),
+                    respect_bookings=bool(body.get("respect_bookings", True)))}, 201
+            if path == "/api/paper/calibrate":
+                return {"ok": True, "calibration": paper_flow.calibrate_meter(body)}, 200
+            if path == "/api/paper/matches/resolve":
+                return {"ok": True, "match": paper_flow.resolve_match(
+                    body.get("bench_id", "BENCH-01"), int(body["beat"]),
+                    claimed_meter=body.get("meter_id"), claimed_slice=body.get("slice_id"),
+                    on_mismatch=body.get("on_mismatch", "restore_facts"))}, 200
+            if path == "/api/paper/inspect":
+                return paper_flow.inspect_at_entry(body), 200
+
             raise DrillError("not_found", f"没有这个 POST 路径: {path}", 404)
 
         def _replay(self, case: str, late_ack: bool):
@@ -239,6 +312,12 @@ def create_handler(engine: Engine):
                     "POST /api/cabinets/B/route",
                     "POST /api/admin/restart",
                     "GET  /api/replay?case=reconnect",
+                    "GET  /api/paper/board",
+                    "POST /api/paper/scenario/run",
+                    "POST /api/paper/inspect",
+                    "POST /api/paper/calibrate",
+                    "POST /api/paper/matches/resolve",
+                    "POST /api/paper/slots/reserve",
                 ],
             }
 

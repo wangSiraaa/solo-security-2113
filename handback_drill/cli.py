@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sys
 import tempfile
 import threading
 import urllib.error
@@ -14,6 +15,8 @@ from pathlib import Path
 from typing import Any
 
 from .engine import Engine
+from .paper import PaperFlow
+from .paper_scenario import render_paper_report, run_paper_scenario
 from .scenario import run_branch, run_empty_walkthrough, run_old_plan
 from .server import create_handler, serve
 from .store import Store
@@ -177,6 +180,98 @@ def cmd_recheck(args: argparse.Namespace) -> int:
     return 0
 
 
+def _paper_db_paths(db: str) -> tuple[Path, Path, Path]:
+    db_path = Path(db).resolve()
+    out_dir = db_path.parent
+    return db_path, out_dir / "paper-drill-report.md", out_dir / "paper-drill-result.json"
+
+
+def cmd_paper_run(args: argparse.Namespace) -> int:
+    """Run the full night-shift paper scenario against a durable SQLite DB."""
+    result = run_paper_scenario(args.db)
+    db_path, report_path, json_path = _paper_db_paths(args.db)
+    report = render_paper_report(result)
+    report_path.write_text(report, encoding="utf-8")
+    json_path.write_text(
+        json.dumps(result, ensure_ascii=False, indent=2, default=str), encoding="utf-8"
+    )
+    if args.json:
+        _print_json(result)
+    else:
+        print(report)
+        print(f"\n报告已写入: {report_path}")
+        print(f"结构化结果: {json_path}")
+        print(f"持久数据库: {db_path}")
+    if result.get("reopen_check") and not result["reopen_check"].get("ok"):
+        print("WARN: 重启复查计数不一致", file=sys.stderr)
+    return 0 if result.get("ok") else 1
+
+
+def render_board_compact(board: dict[str, Any], beat: int | None = None) -> str:
+    lines = ["=== 仓台看板：占槽 / 入格 / 单据去向 ==="]
+    beats = board["by_beat"]
+    if beat is not None:
+        beats = {str(beat): beats.get(str(beat), {})}
+    for b, bucket in sorted(beats.items(), key=lambda kv: int(kv[0])):
+        lines.append(f"\n-- 第{b}拍（{('晚班' if int(b) >= 4 else '早班')}）--")
+        if not bucket.get("slot_occupants") and not bucket.get("placements") and not bucket.get("orders"):
+            lines.append("   （本拍无记录）")
+        for occ in bucket.get("slot_occupants", []):
+            lines.append(
+                f"   🔧 占槽 {occ['occupant_kind']} `{occ['occupant_id']}` "
+                f"← 单 {occ.get('order_id')} / 预约 {occ.get('booking_id') or '-'}"
+            )
+        for pl in bucket.get("placements", []):
+            lines.append(
+                f"   📦 真入格 `{pl['strip_id']}` → {pl['cell_kind']}格 `{pl['cell_id']}` "
+                f"｜联 {pl['slip_no']}｜读数 {pl['observation']}｜区间 [{pl['interval'][0]}, {pl['interval'][1]}]"
+            )
+        for o in bucket.get("orders", []):
+            extra = f"｜格 {o['cell_id']}｜联 {o['slip_no']}" if o.get("cell_id") else ""
+            lines.append(f"   • 单 `{o['id']}` {o['title']} => {o['disposition_label']}{extra}")
+    open_todos = [t for t in board["todos"] if t["status"] == "open"]
+    if open_todos:
+        lines.append("\n-- 开放待办 --")
+        for t in open_todos:
+            lines.append(f"   #{t['id']} [{t['kind']}] {t['detail']}")
+    lines.append(f"\n库内合计：单据 {len(board['orders'])}、签入 {len(board['placements'])}、"
+                 f"占槽 {len(board['slot_occupancy'])}、匹配留痕 {len(board['matches'])}、"
+                 f"开放待办 {len(open_todos)}")
+    return "\n".join(lines)
+
+
+def cmd_paper_board(args: argparse.Namespace) -> int:
+    store = Store(args.db)
+    try:
+        flow = PaperFlow(store, Engine(store))
+        board = flow.warehouse_board(args.beat)
+    finally:
+        store.close()
+    if args.json:
+        _print_json(board)
+    else:
+        print(render_board_compact(board, args.beat))
+    return 0
+
+
+def cmd_paper_inspect(args: argparse.Namespace) -> int:
+    """Generic local inspection entry: register a new batch's reading and route it."""
+    if args.file:
+        payload = json.loads(Path(args.file).read_text(encoding="utf-8"))
+    elif args.payload:
+        payload = json.loads(args.payload)
+    else:
+        raise SystemExit("paper inspect 需要 --payload JSON 或 --file 路径")
+    store = Store(args.db)
+    try:
+        flow = PaperFlow(store, Engine(store))
+        result = flow.inspect_at_entry(payload)
+    finally:
+        store.close()
+    _print_json(result)
+    return 0 if result.get("ok") else 1
+
+
 def _http_json(method: str, url: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
     data = None if payload is None else json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
@@ -288,6 +383,31 @@ def build_parser() -> argparse.ArgumentParser:
     p_recheck = sub.add_parser("recheck", help="读取持久库并打印重启复查结果")
     p_recheck.add_argument("--db", default="handback-drill.db")
     p_recheck.set_defaults(func=cmd_recheck)
+
+    p_paper = sub.add_parser(
+        "paper",
+        help="晚班纸样检测：资源匹配/校准槽/入格联/仓台看板",
+    )
+    paper_sub = p_paper.add_subparsers(dest="paper_command", required=True)
+
+    p_paper_run = paper_sub.add_parser("run", help="按题面跑完整晚班纸样剧本并落库、写报告")
+    p_paper_run.add_argument("--db", default="handback-drill.db", help="持久 SQLite 路径")
+    p_paper_run.add_argument("--json", action="store_true", help="打印完整结构化结果")
+    p_paper_run.set_defaults(func=cmd_paper_run)
+
+    p_paper_board = paper_sub.add_parser("board", help="仓台查询：本拍谁占槽、谁真入格、单据去向")
+    p_paper_board.add_argument("--db", default="handback-drill.db")
+    p_paper_board.add_argument("--beat", type=int, default=None, help="只看某一拍")
+    p_paper_board.add_argument("--json", action="store_true")
+    p_paper_board.set_defaults(func=cmd_paper_board)
+
+    p_paper_inspect = paper_sub.add_parser(
+        "inspect", help="本地检件入口：用相同入口登记任意新仪器/试纸/读数并给出去向"
+    )
+    p_paper_inspect.add_argument("--db", default="handback-drill.db")
+    p_paper_inspect.add_argument("--payload", help="JSON 请求体（strip_id/beat/observation/...）")
+    p_paper_inspect.add_argument("--file", help="从 JSON 文件读取请求体")
+    p_paper_inspect.set_defaults(func=cmd_paper_inspect)
     return parser
 
 

@@ -181,6 +181,58 @@ function renderReplay(result) {
   $("#replay-output").textContent = lines.join("\n");
 }
 
+function paperBadgeClass(disposition) {
+  if (disposition && disposition.startsWith("done")) return "paper-done";
+  if (disposition === "under_inspected" || disposition === "under_inspected_postponed" ||
+      disposition === "mismatch_blocked") return "paper-bad";
+  if (disposition === "retest_required" || disposition === "precision_insufficient") return "paper-warn";
+  return "paper-wait";
+}
+
+function renderPaperBoard(board) {
+  const beats = Object.values(board.by_beat || {});
+  if (!beats.length) {
+    $("#paper-board").innerHTML = '<p class="muted">纸样台账为空：先点击“运行晚班纸样剧本”。</p>';
+    return;
+  }
+  const blocks = beats.map((b) => {
+    const slotRows = (b.slot_occupants || []).map((s) => `
+      <tr><td>🔧 校准槽</td><td>${esc(s.occupant_kind)}</td><td><code>${esc(s.occupant_id)}</code></td>
+      <td>${esc(s.order_id || "-")}</td><td>${esc(s.booking_id || "-")}</td></tr>`).join("");
+    const placeRows = (b.placements || []).map((p) => `
+      <tr><td>📦 入格</td><td><code>${esc(p.strip_id)}</code></td>
+      <td>${esc(p.cell_kind)}格 <code>${esc(p.cell_id)}</code></td>
+      <td><code>${esc(p.slip_no || "")}</code></td><td>${esc(p.observation)}｜[${p.interval[0]}, ${p.interval[1]}]</td>
+      <td>${esc(p.order_id)}</td></tr>`).join("");
+    const orderRows = (b.orders || []).map((o) => `
+      <tr><td><code>${esc(o.id)}</code></td><td>${esc(o.title)}</td>
+      <td><span class="badge ${paperBadgeClass(o.disposition)}">${esc(o.disposition_label)}</span></td>
+      <td>${o.cell_id ? esc(o.cell_id) : ""}${o.slip_no ? " / " + esc(o.slip_no) : ""}</td></tr>`).join("");
+    return `
+      <div class="paper-beat">
+        <h4>第 ${b.beat} 拍 <span class="muted">${b.beat >= 4 ? "晚班" : "早班"}</span></h4>
+        ${slotRows ? `<table class="paper-table"><thead><tr><th>事项</th><th>类型</th><th>占用/对象</th><th>作业单</th><th>预约</th></tr></thead><tbody>${slotRows}</tbody></table>` : ""}
+        ${placeRows ? `<table class="paper-table"><thead><tr><th>事项</th><th>纸样</th><th>仓格</th><th>入格联</th><th>读数/区间</th><th>单</th></tr></thead><tbody>${placeRows}</tbody></table>` : ""}
+        <table class="paper-table"><thead><tr><th>单号</th><th>标题</th><th>去向</th><th>格/联</th></tr></thead><tbody>${orderRows}</tbody></table>
+      </div>`;
+  }).join("");
+  const openTodos = (board.todos || []).filter((t) => t.status === "open");
+  const todoHtml = openTodos.length
+    ? `<div class="paper-todos"><strong>开放待办（${openTodos.length}）</strong>` +
+      openTodos.map((t) => `<div class="todo">#${t.id} [${esc(t.kind)}] ${esc(t.detail)}</div>`).join("") + `</div>`
+    : '<p class="muted">没有开放待办。</p>';
+  const s = board;
+  $("#paper-board").innerHTML = `
+    <p class="muted">库内合计：单据 ${s.orders.length}、实际签入 ${s.placements.length}、
+      占槽记录 ${s.slot_occupancy.length}、匹配留痕 ${s.matches.length}、开放待办 ${openTodos.length}</p>
+    ${blocks}${todoHtml}`;
+}
+
+async function refreshPaperBoard() {
+  const data = await api("GET", "/api/paper/board");
+  renderPaperBoard(data.board);
+}
+
 document.addEventListener("click", async (ev) => {
   const btn = ev.target.closest("button");
   if (!btn) return;
@@ -218,6 +270,19 @@ document.addEventListener("click", async (ev) => {
       $("#replay-output").textContent = "回放运行中……";
       const result = await api("GET", `/api/replay?case=${encodeURIComponent(kind)}`);
       renderReplay(result);
+    } else if (btn.dataset.paperRun !== undefined) {
+      $("#paper-board").innerHTML = '<p class="muted">晚班纸样剧本运行中（含全部断言）……</p>';
+      const result = await api("POST", "/api/paper/scenario/run", {});
+      renderPaperBoard(result.board);
+      showMessage(
+        `纸样剧本完成：${result.summary.checks_passed}/${result.summary.checks_total} 断言通过；` +
+        `${result.summary.orders} 张单、${result.summary.placements} 次实际签入、` +
+        `${result.summary.open_todos} 个开放待办。`,
+        !result.ok,
+      );
+      await refresh().catch(() => {});
+    } else if (btn.dataset.paperRefresh !== undefined) {
+      await refreshPaperBoard();
     }
   } catch (err) {
     await refresh().catch(() => {});
@@ -225,3 +290,4 @@ document.addEventListener("click", async (ev) => {
 });
 
 refresh().catch((err) => showMessage(err.message, true));
+refreshPaperBoard().catch((err) => showMessage(err.message, true));

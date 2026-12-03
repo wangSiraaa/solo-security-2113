@@ -159,6 +159,12 @@ class Store:
             cur = self.conn.execute(sql, tuple(params))
             return cur
 
+    def execute_named(self, sql: str, params: dict[str, Any]) -> sqlite3.Cursor:
+        """Execute with a named-parameter mapping (``:name`` placeholders)."""
+        with self.lock:
+            cur = self.conn.execute(sql, params)
+            return cur
+
     @contextmanager
     def transaction(self):
         with self.lock:

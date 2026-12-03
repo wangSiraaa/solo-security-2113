@@ -1,0 +1,2818 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "甲柜第0拍凭持久回执归新站/G2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙柜第0拍仍在旧租约内归旧站/G1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "早班匹配为 M-07+S-11 同条 RCP-A-01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "第4拍甲柜仍为新站/G2（持久回执）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "第4拍乙柜由租约到期围栏判给新站/G2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "第4拍事实配对恢复为 M-07+S-21（RCP-B-04/乙柜）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "M-07 被识别为已转柜（两张回条历史）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "槽位冲突被规则拦截 slot_booking_conflict",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预约状态=postponed 且改到第5拍",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "标定单 DOC-CAL-01 实办 done_calibrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仓台可查第4拍占槽者=M-07 标定（谁占槽）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "两张主单之一 DOC-PBOOK-4 留下欠检去向",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-NEAR 窄区间 [11.75,11.95] 完全在安全带 12.0 内",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-NEAR 主单 DOC-PNEAR-01 实办并入 NT-01（谁真入格）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-NEAR 入格不占校准槽（slot_occupancy 仍只有标定）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "入格单幂等重放 replayed=True 且仍是 NT-01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "NT-01 只有一条签入记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "对照 Route B：同读数宽区间上界 12.40 跨线 -> 必须补测（本次选 A 故未走此路）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "顺延件第5拍实办 done_placed_normal 入 NT-02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "原约夹预约状态 completed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "顺延待办已 resolved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "错误申报匹配被判 mismatch_restored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S-22 实际柜为乙柜 B（另一柜）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复的两件同台是 M-07+S-21（RCP-B-04）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-FAR 匹配留痕为 mismatch_restored（未照用原匹配）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-FAR 读数远离限值 -> 实办入常温格 NT-03（仓格齐）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P-DRY-1 区间整体高于干燥线 -> done_placed_dry 签入 DRY-01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "签入后 DRY-01 状态=in_use",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "同读数第二次登记落 awaiting_cell（待补位），不重复签格",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "待补位 todo 为 drying_cell_pending 且 open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "DRY-01 仍只有一条签入记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "新批旧刻度表被拒：DOC-PNEW-1 欠检 no_applicable_calibration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "欠检理由明确写明早班刻度晚班不适用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route B 宽区间 [11.15,12.25] 跨线 -> retest_required（不发联）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "M-10 标定实办",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "新批不同仪器+读数走同一入口正常入格 NT-04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-CAL-01=done_calibrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PBOOK-4=under_inspected_postponed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PNEAR-01=done_placed_normal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PBOOK-5=done_placed_normal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PFAR-01=done_placed_normal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PDRY-1=done_placed_dry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PDRY-2=awaiting_cell",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PNEW-1=under_inspected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PNEW-2=retest_required",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-PNEW-3=done_placed_normal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "去向留痕 DOC-CAL-M010=done_calibrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仓台第4拍看板含占槽记录（M-07/DOC-CAL-01）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仓台第4拍看板含真入格记录（P-NEAR/NT-01/GL联）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "全库共5条实际签入（NT1/NT2/NT3/DRY1/NT4）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "开放待办含待补位/欠检/补测各一笔以上",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "frames": [
+    {
+      "tick": 0,
+      "label": "班底登记：旧演练台甲/乙柜 + 保护室检查台、格位、仪器与试纸台账",
+      "notes": [
+        "旧台重置为空柜剧本：甲柜 A、乙柜 B，旧租约到第3拍；第4拍起由可信班次围栏判给新代。",
+        "检查台 BENCH-01 只有一个校准槽（容量1），台内标准夹 CLAMP-STD-01 可给窄误差 ±0.10。",
+        "纸样室现有常温格 NT-01..NT-04 与干燥格 DRY-01（登记时均空闲、仓格齐）。"
+      ],
+      "actions": [
+        {
+          "label": "旧台：第0拍班初窗口对甲柜取得持久停用回执",
+          "ok": true,
+          "brief": {}
+        },
+        {
+          "label": "档案保护室登记主检查台（唯一校准槽+标准夹，甲/乙柜送达均归此台）",
+          "ok": true,
+          "brief": {
+            "id": "BENCH-01"
+          }
+        },
+        {
+          "label": "纸样室登记现有常温格 01",
+          "ok": true,
+          "brief": {
+            "cell": "NT-01",
+            "kind": "normal",
+            "status": "free"
+          }
+        },
+        {
+          "label": "纸样室登记现有常温格 02",
+          "ok": true,
+          "brief": {
+            "cell": "NT-02",
+            "kind": "normal",
+            "status": "free"
+          }
+        },
+        {
+          "label": "纸样室登记现有常温格 03",
+          "ok": true,
+          "brief": {
+            "cell": "NT-03",
+            "kind": "normal",
+            "status": "free"
+          }
+        },
+        {
+          "label": "纸样室登记现有常温格 04",
+          "ok": true,
+          "brief": {
+            "cell": "NT-04",
+            "kind": "normal",
+            "status": "free"
+          }
+        },
+        {
+          "label": "纸样室登记现有干燥格 01",
+          "ok": true,
+          "brief": {
+            "cell": "DRY-01",
+            "kind": "dry",
+            "status": "free"
+          }
+        },
+        {
+          "label": "登记已转柜小型模拟湿度计 YQ-M-007（先前只有早班校准）",
+          "ok": true,
+          "brief": {
+            "id": "YQ-M-007"
+          }
+        },
+        {
+          "label": "登记随件标片 S-11（早班同条）",
+          "ok": true,
+          "brief": {
+            "id": "BP-S-011"
+          }
+        },
+        {
+          "label": "登记随件参考标片 S-21（已验）",
+          "ok": true,
+          "brief": {
+            "id": "BP-S-021"
+          }
+        },
+        {
+          "label": "登记随件标片 S-22（回执另有柜）",
+          "ok": true,
+          "brief": {
+            "id": "BP-S-022"
+          }
+        },
+        {
+          "label": "登记下一批随件参考标片 S-31（已验）",
+          "ok": true,
+          "brief": {
+            "id": "BP-S-031"
+          }
+        },
+        {
+          "label": "登记下一批旧刻度表 YQ-M-009（仅早班校准）",
+          "ok": true,
+          "brief": {
+            "id": "YQ-M-009"
+          }
+        },
+        {
+          "label": "登记下一批新表 YQ-M-010（到台时尚无晚班校准）",
+          "ok": true,
+          "brief": {
+            "id": "YQ-M-010"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-BOOKED-01（允许读数误差 ±0.15）",
+          "ok": true,
+          "brief": {
+            "id": "P-BOOKED-01"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-NEAR-01（允许读数误差 ±0.5）",
+          "ok": true,
+          "brief": {
+            "id": "P-NEAR-01"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-FAR-01（允许读数误差 ±0.5）",
+          "ok": true,
+          "brief": {
+            "id": "P-FAR-01"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-DRY-01（允许读数误差 ±0.5）",
+          "ok": true,
+          "brief": {
+            "id": "P-DRY-01"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-NEW-01（允许读数误差 ±0.5）",
+          "ok": true,
+          "brief": {
+            "id": "P-NEW-01"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-NEW-02（允许读数误差 ±0.8）",
+          "ok": true,
+          "brief": {
+            "id": "P-NEW-02"
+          }
+        },
+        {
+          "label": "纸样室登记试纸 P-NEW-03（允许读数误差 ±0.5）",
+          "ok": true,
+          "brief": {
+            "id": "P-NEW-03"
+          }
+        },
+        {
+          "label": "早班末预约：P-BOOKED-01 预约第4拍使用标准夹（唯一槽）",
+          "ok": true,
+          "brief": {
+            "booking": "BK-CLAMP-PBOOK",
+            "status": "booked",
+            "beat": 4
+          }
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "label": "第1拍·早班甲柜随件回条：M-07 与 S-11 同条具名到台",
+      "notes": [
+        "具名实收回条是资源匹配的一手事实：柜号、送达时刻、仪器号三者齐备。"
+      ],
+      "actions": [
+        {
+          "label": "登记回条 RCP-A-01（甲柜，第1拍接受，M-07+S-11）",
+          "ok": true,
+          "brief": {
+            "id": "RCP-A-01"
+          }
+        },
+        {
+          "label": "资源站按事实匹配（早班）",
+          "ok": true,
+          "brief": {
+            "match": "MATCH-1-AAC91E4C",
+            "status": "valid",
+            "pair": "YQ-M-007+BP-S-011",
+            "receipt": "RCP-A-01"
+          }
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "label": "第4拍·晚班开始：同一台 M-07 随乙柜转柜到达，选标准夹路线（Route A）",
+      "notes": [
+        "旧台第4拍：甲柜凭持久回执=G2新站；乙柜旧租约到期，代次围栏判 G2新站。",
+        "RCP-B-04 同条再次具名仪器号 YQ-M-007 -> 这是“同一台已转柜的表”。",
+        "决策：本次选 Route A——用台内标准夹为实收 M-07 重新标定，窄误差可验证纸样；",
+        "唯一校准槽本拍被标定占一拍，原约用夹的 P-BOOKED-01 顺延到第5拍。"
+      ],
+      "actions": [
+        {
+          "label": "登记晚班乙柜具名实收回条 RCP-B-04（M-07 转柜 + 已验 S-21）",
+          "ok": true,
+          "brief": {
+            "id": "RCP-B-04"
+          }
+        },
+        {
+          "label": "资源站确认本拍同台配对（取 M-07 最新实际回条）",
+          "ok": true,
+          "brief": {
+            "match": "MATCH-4-38ED7089",
+            "status": "valid",
+            "pair": "YQ-M-007+BP-S-021",
+            "receipt": "RCP-B-04"
+          }
+        },
+        {
+          "label": "尝试把唯一槽直接派给 M-07 标定 -> 与约夹件冲突",
+          "ok": false,
+          "code": "slot_booking_conflict",
+          "message": "第4拍校准槽已有约夹件 P-BOOKED-01（预约 BK-CLAMP-PBOOK）；新占用方须先把原预约顺延"
+        },
+        {
+          "label": "把原约用夹的 P-BOOKED-01 顺延到第5拍并登记待办",
+          "ok": true,
+          "brief": {
+            "booking": "BK-CLAMP-PBOOK",
+            "status": "postponed",
+            "beat": 5
+          }
+        },
+        {
+          "label": "Route A 实办：标准夹为 M-07 重新标定（占槽一拍，窄误差 ±0.10）",
+          "ok": true,
+          "brief": {
+            "order": "DOC-CAL-01",
+            "disposition": "done_calibrated",
+            "slip_no": null,
+            "cell_id": null,
+            "decision": "calibrated",
+            "replayed": false
+          }
+        },
+        {
+          "label": "为被顺延的约夹件 P-BOOKED-01 留第4拍单：欠检·顺延去向",
+          "ok": true,
+          "brief": {
+            "id": "DOC-PBOOK-4"
+          }
+        },
+        {
+          "label": "本地检件入口读 P-NEAR-01 当次观测 11.85（靠近边界），用晚班夹标表判定",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PNEAR-01",
+            "disposition": "done_placed_normal",
+            "slip_no": "GL-晚班-0001",
+            "cell_id": "NT-01",
+            "decision": "normal",
+            "replayed": false
+          }
+        },
+        {
+          "label": "同一 request_id 重放 -> 幂等返回原入格联，不重复签格",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PNEAR-01",
+            "disposition": "done_placed_normal",
+            "slip_no": "GL-晚班-0001",
+            "cell_id": "NT-01",
+            "decision": "normal",
+            "replayed": true
+          }
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "label": "第5拍·顺延件续办：空槽夹验 P-BOOKED-01 并入常温格",
+      "notes": [
+        "唯一槽只占一拍；第5拍槽空，原预约按顺延结果执行标准夹直验。"
+      ],
+      "actions": [
+        {
+          "label": "登记第5拍乙柜回条 RCP-B-05：标片 S-22 实际进了另一柜（乙柜）",
+          "ok": true,
+          "brief": {
+            "id": "RCP-B-05"
+          }
+        },
+        {
+          "label": "第5拍槽位派给顺延约夹件 P-BOOKED-01（持原预约 BK-CLAMP-PBOOK）",
+          "ok": true,
+          "brief": {
+            "occupancy": "SLOTUSE-5-688D8D1E",
+            "beat": 5,
+            "occupant": "P-BOOKED-01"
+          }
+        },
+        {
+          "label": "标准夹直验 P-BOOKED-01（观测 9.60，窄区间）并入 NT-02",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PBOOK-5",
+            "disposition": "done_placed_normal",
+            "slip_no": "GL-晚班-0002",
+            "cell_id": "NT-02",
+            "decision": "normal",
+            "replayed": false
+          }
+        },
+        {
+          "label": "预约办结并关闭顺延待办",
+          "ok": true,
+          "brief": {
+            "booking": "BK-CLAMP-PBOOK",
+            "status": "completed",
+            "beat": 5
+          }
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "label": "第6拍·另一柜标片突变：拒用原匹配，恢复两件同台；远读单与干燥单",
+      "notes": [
+        "新单申报用标片 S-22，但 RCP-B-05 证明 S-22 实际在乙柜、与 M-08 同条；",
+        "资源站不能照用旧匹配，按事实把 M-07 与 S-21（RCP-B-04）恢复到 BENCH-01 同台。"
+      ],
+      "actions": [
+        {
+          "label": "资源站复核 S-22 申报匹配 -> 不成立，定位标片实际柜并恢复同台",
+          "ok": true,
+          "brief": {
+            "match": "MATCH-6-CBD9533D",
+            "status": "mismatch_restored",
+            "pair": "YQ-M-007+BP-S-021",
+            "receipt": "RCP-B-04"
+          }
+        },
+        {
+          "label": "办远读单 P-FAR-01（申报仍带 S-22）：入口内自动按事实恢复匹配",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PFAR-01",
+            "disposition": "done_placed_normal",
+            "slip_no": "GL-晚班-0003",
+            "cell_id": "NT-03",
+            "decision": "normal",
+            "replayed": false
+          }
+        },
+        {
+          "label": "送确定须干燥纸样 P-DRY-01（读数 14.60），干燥格 DRY-01 空闲 -> 实际签入",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PDRY-1",
+            "disposition": "done_placed_dry",
+            "slip_no": "GL-晚班-0004",
+            "cell_id": "DRY-01",
+            "decision": "dry_required",
+            "replayed": false
+          }
+        },
+        {
+          "label": "按题面只把干燥格 DRY-01 改为正在使用（其余事实不动）",
+          "ok": true,
+          "brief": {
+            "cell": "DRY-01",
+            "kind": "dry",
+            "status": "in_use"
+          }
+        },
+        {
+          "label": "用 P-DRY-01 同次读数 14.60 再登记一单 -> 无空干燥格，登记待补位",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PDRY-2",
+            "disposition": "awaiting_cell",
+            "slip_no": null,
+            "cell_id": null,
+            "decision": "dry_required",
+            "replayed": false
+          }
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "label": "第7拍·下一批：相同检件入口登记不同仪器和读数",
+      "notes": [
+        "入口不变：POST /api/paper/inspect 或 ./drill paper inspect；",
+        "新仪器 YQ-M-009 只有早班刻度 -> 欠检；新标片 S-31 宽区间近线 -> 补测；",
+        "新表 YQ-M-010 当拍先夹标再远读 -> 正常入格。"
+      ],
+      "actions": [
+        {
+          "label": "登记第7拍新回条 RCP-A-07（甲柜：M-09 + 已验 S-31）",
+          "ok": true,
+          "brief": {
+            "id": "RCP-A-07"
+          }
+        },
+        {
+          "label": "登记第7拍新回条 RCP-B-07（乙柜：新表 M-10 + 标片 S-41）",
+          "ok": true,
+          "brief": {
+            "id": "RCP-B-07"
+          }
+        },
+        {
+          "label": "新批 P-NEW-01 用只有早班校准的 M-09 读 9.10 -> 欠检",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PNEW-1",
+            "disposition": "under_inspected",
+            "slip_no": null,
+            "cell_id": null,
+            "decision": "no_calibration",
+            "replayed": false
+          }
+        },
+        {
+          "label": "新批 P-NEW-02 用已验 S-31 宽区间读 11.70 -> 区间跨线补测",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PNEW-2",
+            "disposition": "retest_required",
+            "slip_no": null,
+            "cell_id": null,
+            "decision": "crosses_boundary",
+            "replayed": false
+          }
+        },
+        {
+          "label": "新表 M-10 第7拍用标准夹标定（占第7拍槽）",
+          "ok": true,
+          "brief": {
+            "order": "DOC-CAL-M010",
+            "disposition": "done_calibrated",
+            "slip_no": null,
+            "cell_id": null,
+            "decision": "calibrated",
+            "replayed": false
+          }
+        },
+        {
+          "label": "新批 P-NEW-03 用 M-10 当拍校准读 10.20（远离限值）-> 入 NT-04",
+          "ok": true,
+          "brief": {
+            "order": "DOC-PNEW-3",
+            "disposition": "done_placed_normal",
+            "slip_no": "GL-晚班-0005",
+            "cell_id": "NT-04",
+            "decision": "normal",
+            "replayed": false
+          }
+        }
+      ]
+    }
+  ],
+  "board": {
+    "ok": true,
+    "current_tick": 7,
+    "night_start_tick": 4,
+    "by_beat": {
+      "4": {
+        "beat": 4,
+        "slot_occupants": [
+          {
+            "occupancy_id": "SLOTUSE-4-CEDA7B98",
+            "bench_id": "BENCH-01",
+            "occupant_kind": "meter_calibration",
+            "occupant_id": "YQ-M-007",
+            "order_id": "DOC-CAL-01",
+            "booking_id": null,
+            "status": "occupied"
+          }
+        ],
+        "placements": [
+          {
+            "order_id": "DOC-PNEAR-01",
+            "slip_no": "GL-晚班-0001",
+            "strip_id": "P-NEAR-01",
+            "cell_id": "NT-01",
+            "cell_kind": "normal",
+            "observation": 11.85,
+            "interval": [
+              11.75,
+              11.95
+            ],
+            "signed_at": "2026-12-03 17:55:51"
+          }
+        ],
+        "orders": [
+          {
+            "id": "DOC-CAL-01",
+            "kind": "calibration_job",
+            "title": "标准夹标定单：实收转柜湿度计 M-07（晚班）",
+            "strip_id": null,
+            "meter_id": "YQ-M-007",
+            "slice_id": null,
+            "route": "standard_clamp",
+            "decision": "calibrated",
+            "disposition": "done_calibrated",
+            "disposition_label": "实办·标准夹标定完成并占槽",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": null
+          },
+          {
+            "id": "DOC-PBOOK-4",
+            "kind": "clamp_booking",
+            "title": "已约用夹纸样 P-BOOKED-01 第4拍检件单（槽位冲突顺延）",
+            "strip_id": "P-BOOKED-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": null,
+            "route": "standard_clamp",
+            "decision": "slot_conflict_postponed",
+            "disposition": "under_inspected_postponed",
+            "disposition_label": "欠检·唯一校准槽被占，约夹件顺延至第5拍",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": 1
+          },
+          {
+            "id": "DOC-PNEAR-01",
+            "kind": "placement_slip",
+            "title": "读数靠近安全边界的纸样·晚班安全入格联（入常温）",
+            "strip_id": "P-NEAR-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": "BP-S-021",
+            "route": "clamp_calibrated_meter",
+            "decision": "normal",
+            "disposition": "done_placed_normal",
+            "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+            "slip_no": "GL-晚班-0001",
+            "cell_id": "NT-01",
+            "todo_id": null
+          }
+        ]
+      },
+      "5": {
+        "beat": 5,
+        "slot_occupants": [
+          {
+            "occupancy_id": "SLOTUSE-5-688D8D1E",
+            "bench_id": "BENCH-01",
+            "occupant_kind": "clamp_verify",
+            "occupant_id": "P-BOOKED-01",
+            "order_id": "DOC-PBOOK-5",
+            "booking_id": "BK-CLAMP-PBOOK",
+            "status": "occupied"
+          }
+        ],
+        "placements": [
+          {
+            "order_id": "DOC-PBOOK-5",
+            "slip_no": "GL-晚班-0002",
+            "strip_id": "P-BOOKED-01",
+            "cell_id": "NT-02",
+            "cell_kind": "normal",
+            "observation": 9.6,
+            "interval": [
+              9.5,
+              9.7
+            ],
+            "signed_at": "2026-12-03 17:55:51"
+          }
+        ],
+        "orders": [
+          {
+            "id": "DOC-PBOOK-5",
+            "kind": "placement_slip",
+            "title": "已约标准夹的窄误差纸样·晚班安全入格联（入常温）",
+            "strip_id": "P-BOOKED-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": "BP-S-021",
+            "route": "standard_clamp_direct",
+            "decision": "normal",
+            "disposition": "done_placed_normal",
+            "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+            "slip_no": "GL-晚班-0002",
+            "cell_id": "NT-02",
+            "todo_id": null
+          }
+        ]
+      },
+      "6": {
+        "beat": 6,
+        "slot_occupants": [],
+        "placements": [
+          {
+            "order_id": "DOC-PDRY-1",
+            "slip_no": "GL-晚班-0004",
+            "strip_id": "P-DRY-01",
+            "cell_id": "DRY-01",
+            "cell_kind": "dry",
+            "observation": 14.6,
+            "interval": [
+              14.5,
+              14.7
+            ],
+            "signed_at": "2026-12-03 17:55:51"
+          },
+          {
+            "order_id": "DOC-PFAR-01",
+            "slip_no": "GL-晚班-0003",
+            "strip_id": "P-FAR-01",
+            "cell_id": "NT-03",
+            "cell_kind": "normal",
+            "observation": 7.4,
+            "interval": [
+              7.3,
+              7.5
+            ],
+            "signed_at": "2026-12-03 17:55:51"
+          }
+        ],
+        "orders": [
+          {
+            "id": "DOC-PDRY-1",
+            "kind": "placement_slip",
+            "title": "读数确定须干燥的纸样·晚班安全入格联（进干燥格）",
+            "strip_id": "P-DRY-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": "BP-S-021",
+            "route": "clamp_calibrated_meter",
+            "decision": "dry_required",
+            "disposition": "done_placed_dry",
+            "disposition_label": "实办·确定须干燥，已签入干燥格",
+            "slip_no": "GL-晚班-0004",
+            "cell_id": "DRY-01",
+            "todo_id": null
+          },
+          {
+            "id": "DOC-PDRY-2",
+            "kind": "placement_slip",
+            "title": "读数确定须干燥的纸样·晚班检件单（须干燥·待补位）",
+            "strip_id": "P-DRY-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": "BP-S-021",
+            "route": "clamp_calibrated_meter",
+            "decision": "dry_required",
+            "disposition": "awaiting_cell",
+            "disposition_label": "待补位·须入干燥格但干燥格正在使用",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": 2
+          },
+          {
+            "id": "DOC-PFAR-01",
+            "kind": "placement_slip",
+            "title": "读数远离限值的纸样·晚班安全入格联（入常温）",
+            "strip_id": "P-FAR-01",
+            "meter_id": "YQ-M-007",
+            "slice_id": "BP-S-021",
+            "route": "clamp_calibrated_meter",
+            "decision": "normal",
+            "disposition": "done_placed_normal",
+            "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+            "slip_no": "GL-晚班-0003",
+            "cell_id": "NT-03",
+            "todo_id": null
+          }
+        ]
+      },
+      "7": {
+        "beat": 7,
+        "slot_occupants": [
+          {
+            "occupancy_id": "SLOTUSE-7-BF2A054F",
+            "bench_id": "BENCH-01",
+            "occupant_kind": "meter_calibration",
+            "occupant_id": "YQ-M-010",
+            "order_id": "DOC-CAL-M010",
+            "booking_id": null,
+            "status": "occupied"
+          }
+        ],
+        "placements": [
+          {
+            "order_id": "DOC-PNEW-3",
+            "slip_no": "GL-晚班-0005",
+            "strip_id": "P-NEW-03",
+            "cell_id": "NT-04",
+            "cell_kind": "normal",
+            "observation": 10.2,
+            "interval": [
+              10.1,
+              10.3
+            ],
+            "signed_at": "2026-12-03 17:55:51"
+          }
+        ],
+        "orders": [
+          {
+            "id": "DOC-CAL-M010",
+            "kind": "calibration_job",
+            "title": "标准夹标定单：下一批新表 M-10",
+            "strip_id": null,
+            "meter_id": "YQ-M-010",
+            "slice_id": null,
+            "route": "standard_clamp",
+            "decision": "calibrated",
+            "disposition": "done_calibrated",
+            "disposition_label": "实办·标准夹标定完成并占槽",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": null
+          },
+          {
+            "id": "DOC-PNEW-1",
+            "kind": "placement_slip",
+            "title": "下一批·不同仪器纸样（旧刻度表）·晚班检件单（欠检）",
+            "strip_id": "P-NEW-01",
+            "meter_id": "YQ-M-009",
+            "slice_id": "BP-S-031",
+            "route": "meter",
+            "decision": "no_calibration",
+            "disposition": "under_inspected",
+            "disposition_label": "欠检·无适用校准时不得发晚班安全入格联",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": 3
+          },
+          {
+            "id": "DOC-PNEW-2",
+            "kind": "placement_slip",
+            "title": "下一批·宽区间近线纸样·晚班检件单（跨线补测）",
+            "strip_id": "P-NEW-02",
+            "meter_id": "YQ-M-009",
+            "slice_id": "BP-S-031",
+            "route": "reference_slice_interval",
+            "decision": "crosses_boundary",
+            "disposition": "retest_required",
+            "disposition_label": "补测·区间刚好跨安全边界",
+            "slip_no": null,
+            "cell_id": null,
+            "todo_id": 4
+          },
+          {
+            "id": "DOC-PNEW-3",
+            "kind": "placement_slip",
+            "title": "下一批·新表远读纸样·晚班安全入格联（入常温）",
+            "strip_id": "P-NEW-03",
+            "meter_id": "YQ-M-010",
+            "slice_id": "BP-S-041",
+            "route": "clamp_calibrated_meter",
+            "decision": "normal",
+            "disposition": "done_placed_normal",
+            "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+            "slip_no": "GL-晚班-0005",
+            "cell_id": "NT-04",
+            "todo_id": null
+          }
+        ]
+      }
+    },
+    "slot_occupancy": [
+      {
+        "id": "SLOTUSE-4-CEDA7B98",
+        "bench_id": "BENCH-01",
+        "beat": 4,
+        "occupant_kind": "meter_calibration",
+        "occupant_id": "YQ-M-007",
+        "order_id": "DOC-CAL-01",
+        "booking_id": null,
+        "status": "occupied",
+        "detail": "{\"note\": \"唯一校准槽按拍占用\"}",
+        "created_tick": 4,
+        "detail_obj": {}
+      },
+      {
+        "id": "SLOTUSE-5-688D8D1E",
+        "bench_id": "BENCH-01",
+        "beat": 5,
+        "occupant_kind": "clamp_verify",
+        "occupant_id": "P-BOOKED-01",
+        "order_id": "DOC-PBOOK-5",
+        "booking_id": "BK-CLAMP-PBOOK",
+        "status": "occupied",
+        "detail": "{\"note\": \"唯一校准槽按拍占用\"}",
+        "created_tick": 5,
+        "detail_obj": {}
+      },
+      {
+        "id": "SLOTUSE-7-BF2A054F",
+        "bench_id": "BENCH-01",
+        "beat": 7,
+        "occupant_kind": "meter_calibration",
+        "occupant_id": "YQ-M-010",
+        "order_id": "DOC-CAL-M010",
+        "booking_id": null,
+        "status": "occupied",
+        "detail": "{\"note\": \"唯一校准槽按拍占用\"}",
+        "created_tick": 7,
+        "detail_obj": {}
+      }
+    ],
+    "placements": [
+      {
+        "id": "PLACE-DOC-PBOOK-5",
+        "order_id": "DOC-PBOOK-5",
+        "slip_no": "GL-晚班-0002",
+        "strip_id": "P-BOOKED-01",
+        "cell_id": "NT-02",
+        "cell_kind": "normal",
+        "beat": 5,
+        "observation": 9.6,
+        "interval_low": 9.5,
+        "interval_high": 9.7,
+        "signed_at": "2026-12-03 17:55:51"
+      },
+      {
+        "id": "PLACE-DOC-PDRY-1",
+        "order_id": "DOC-PDRY-1",
+        "slip_no": "GL-晚班-0004",
+        "strip_id": "P-DRY-01",
+        "cell_id": "DRY-01",
+        "cell_kind": "dry",
+        "beat": 6,
+        "observation": 14.6,
+        "interval_low": 14.5,
+        "interval_high": 14.7,
+        "signed_at": "2026-12-03 17:55:51"
+      },
+      {
+        "id": "PLACE-DOC-PFAR-01",
+        "order_id": "DOC-PFAR-01",
+        "slip_no": "GL-晚班-0003",
+        "strip_id": "P-FAR-01",
+        "cell_id": "NT-03",
+        "cell_kind": "normal",
+        "beat": 6,
+        "observation": 7.4,
+        "interval_low": 7.3,
+        "interval_high": 7.5,
+        "signed_at": "2026-12-03 17:55:51"
+      },
+      {
+        "id": "PLACE-DOC-PNEAR-01",
+        "order_id": "DOC-PNEAR-01",
+        "slip_no": "GL-晚班-0001",
+        "strip_id": "P-NEAR-01",
+        "cell_id": "NT-01",
+        "cell_kind": "normal",
+        "beat": 4,
+        "observation": 11.85,
+        "interval_low": 11.75,
+        "interval_high": 11.95,
+        "signed_at": "2026-12-03 17:55:51"
+      },
+      {
+        "id": "PLACE-DOC-PNEW-3",
+        "order_id": "DOC-PNEW-3",
+        "slip_no": "GL-晚班-0005",
+        "strip_id": "P-NEW-03",
+        "cell_id": "NT-04",
+        "cell_kind": "normal",
+        "beat": 7,
+        "observation": 10.2,
+        "interval_low": 10.1,
+        "interval_high": 10.3,
+        "signed_at": "2026-12-03 17:55:51"
+      }
+    ],
+    "orders": [
+      {
+        "id": "DOC-CAL-01",
+        "request_id": null,
+        "idempotency_key": null,
+        "kind": "calibration_job",
+        "title": "标准夹标定单：实收转柜湿度计 M-07（晚班）",
+        "beat": 4,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": null,
+        "meter_id": "YQ-M-007",
+        "slice_id": null,
+        "route": "standard_clamp",
+        "decision": "calibrated",
+        "disposition": "done_calibrated",
+        "disposition_label": "实办·标准夹标定完成并占槽",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": null,
+        "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+        "todo_id": null,
+        "match_id": null,
+        "payload": "{\"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}, \"slot\": {\"beat\": 4, \"id\": \"SLOTUSE-4-CEDA7B98\", \"occupant_id\": \"YQ-M-007\", \"occupant_kind\": \"meter_calibration\"}}",
+        "created_tick": 4,
+        "updated_tick": 4,
+        "payload_obj": {
+          "calibration": {
+            "clamp_id": "CLAMP-STD-01",
+            "error_bound": 0.1,
+            "id": "CAL-M007-PM-T4",
+            "method": "standard_clamp",
+            "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+            "shift": "晚班",
+            "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+            "valid_from_tick": 4,
+            "valid_through_tick": 10
+          },
+          "slot": {
+            "beat": 4,
+            "id": "SLOTUSE-4-CEDA7B98",
+            "occupant_id": "YQ-M-007",
+            "occupant_kind": "meter_calibration"
+          }
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PBOOK-4",
+        "request_id": null,
+        "idempotency_key": null,
+        "kind": "clamp_booking",
+        "title": "已约用夹纸样 P-BOOKED-01 第4拍检件单（槽位冲突顺延）",
+        "beat": 4,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-BOOKED-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": null,
+        "route": "standard_clamp",
+        "decision": "slot_conflict_postponed",
+        "disposition": "under_inspected_postponed",
+        "disposition_label": "欠检·唯一校准槽被占，约夹件顺延至第5拍",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": "BK-CLAMP-PBOOK",
+        "slot_occupancy_id": null,
+        "todo_id": 1,
+        "match_id": null,
+        "payload": "{\"note\": \"本拍不发入格联；第5拍空槽后按原预约夹验\", \"reason\": \"slot_occupied_by_meter_calibration\", \"rescheduled_beat\": 5}",
+        "created_tick": 4,
+        "updated_tick": 4,
+        "payload_obj": {
+          "note": "本拍不发入格联；第5拍空槽后按原预约夹验",
+          "reason": "slot_occupied_by_meter_calibration",
+          "rescheduled_beat": 5
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PNEAR-01",
+        "request_id": "REQ-DOC-PNEAR-01",
+        "idempotency_key": "REQ-DOC-PNEAR-01",
+        "kind": "placement_slip",
+        "title": "读数靠近安全边界的纸样·晚班安全入格联（入常温）",
+        "beat": 4,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-NEAR-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "route": "clamp_calibrated_meter",
+        "decision": "normal",
+        "disposition": "done_placed_normal",
+        "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+        "slip_no": "GL-晚班-0001",
+        "cell_id": "NT-01",
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": null,
+        "match_id": "MATCH-4-92863459",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": {\"basis_id\": \"CAL-M007-PM-T4\", \"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}, \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"clamp_calibrated_meter\", \"meter_id\": \"YQ-M-007\", \"method\": \"standard_clamp\", \"note\": \"使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）\"}, \"decision_label\": \"区间完全处于安全带\", \"interval\": {\"explicit_upper_bound\": 11.95, \"half_width\": 0.1, \"high\": 11.95, \"interval_text\": \"[11.75, 11.95]（明写上界 U=11.95）\", \"low\": 11.75, \"value\": 11.85}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 4, \"meter_id\": \"YQ-M-007\", \"receipt_id\": \"RCP-B-04\", \"slice_id\": \"BP-S-021\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 11.85}, \"requested_route\": \"meter\", \"strip_title\": \"读数靠近安全边界的纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 4,
+        "updated_tick": 4,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": {
+            "basis_id": "CAL-M007-PM-T4",
+            "calibration": {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M007-PM-T4",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+              "valid_from_tick": 4,
+              "valid_through_tick": 10
+            },
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "clamp_calibrated_meter",
+            "meter_id": "YQ-M-007",
+            "method": "standard_clamp",
+            "note": "使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）"
+          },
+          "decision_label": "区间完全处于安全带",
+          "interval": {
+            "explicit_upper_bound": 11.95,
+            "half_width": 0.1,
+            "high": 11.95,
+            "interval_text": "[11.75, 11.95]（明写上界 U=11.95）",
+            "low": 11.75,
+            "value": 11.85
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 4,
+              "meter_id": "YQ-M-007",
+              "receipt_id": "RCP-B-04",
+              "slice_id": "BP-S-021"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 11.85
+          },
+          "requested_route": "meter",
+          "strip_title": "读数靠近安全边界的纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": {
+          "id": "PLACE-DOC-PNEAR-01",
+          "order_id": "DOC-PNEAR-01",
+          "slip_no": "GL-晚班-0001",
+          "strip_id": "P-NEAR-01",
+          "cell_id": "NT-01",
+          "cell_kind": "normal",
+          "beat": 4,
+          "observation": 11.85,
+          "interval_low": 11.75,
+          "interval_high": 11.95,
+          "signed_at": "2026-12-03 17:55:51"
+        }
+      },
+      {
+        "id": "DOC-PBOOK-5",
+        "request_id": "REQ-DOC-PBOOK-5",
+        "idempotency_key": "REQ-DOC-PBOOK-5",
+        "kind": "placement_slip",
+        "title": "已约标准夹的窄误差纸样·晚班安全入格联（入常温）",
+        "beat": 5,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-BOOKED-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "route": "standard_clamp_direct",
+        "decision": "normal",
+        "disposition": "done_placed_normal",
+        "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+        "slip_no": "GL-晚班-0002",
+        "cell_id": "NT-02",
+        "booking_id": "BK-CLAMP-PBOOK",
+        "slot_occupancy_id": "SLOTUSE-5-688D8D1E",
+        "todo_id": null,
+        "match_id": "MATCH-5-95DC31B6",
+        "payload": "{\"allowed_error\": 0.15, \"basis\": {\"basis_id\": \"SLOTUSE-5-688D8D1E\", \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"standard_clamp_direct\", \"method\": \"standard_clamp\", \"note\": \"约夹件在唯一校准槽内由台内标准夹直接验证（窄误差）\", \"slot_occupancy_id\": \"SLOTUSE-5-688D8D1E\"}, \"decision_label\": \"区间完全处于安全带\", \"interval\": {\"explicit_upper_bound\": 9.7, \"half_width\": 0.1, \"high\": 9.7, \"interval_text\": \"[9.50, 9.70]（明写上界 U=9.70）\", \"low\": 9.5, \"value\": 9.6}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 4, \"meter_id\": \"YQ-M-007\", \"receipt_id\": \"RCP-B-04\", \"slice_id\": \"BP-S-021\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 9.6}, \"requested_route\": \"standard_clamp_direct\", \"strip_title\": \"已约标准夹的窄误差纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 5,
+        "updated_tick": 5,
+        "payload_obj": {
+          "allowed_error": 0.15,
+          "basis": {
+            "basis_id": "SLOTUSE-5-688D8D1E",
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "standard_clamp_direct",
+            "method": "standard_clamp",
+            "note": "约夹件在唯一校准槽内由台内标准夹直接验证（窄误差）",
+            "slot_occupancy_id": "SLOTUSE-5-688D8D1E"
+          },
+          "decision_label": "区间完全处于安全带",
+          "interval": {
+            "explicit_upper_bound": 9.7,
+            "half_width": 0.1,
+            "high": 9.7,
+            "interval_text": "[9.50, 9.70]（明写上界 U=9.70）",
+            "low": 9.5,
+            "value": 9.6
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 4,
+              "meter_id": "YQ-M-007",
+              "receipt_id": "RCP-B-04",
+              "slice_id": "BP-S-021"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 9.6
+          },
+          "requested_route": "standard_clamp_direct",
+          "strip_title": "已约标准夹的窄误差纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": {
+          "id": "PLACE-DOC-PBOOK-5",
+          "order_id": "DOC-PBOOK-5",
+          "slip_no": "GL-晚班-0002",
+          "strip_id": "P-BOOKED-01",
+          "cell_id": "NT-02",
+          "cell_kind": "normal",
+          "beat": 5,
+          "observation": 9.6,
+          "interval_low": 9.5,
+          "interval_high": 9.7,
+          "signed_at": "2026-12-03 17:55:51"
+        }
+      },
+      {
+        "id": "DOC-PDRY-1",
+        "request_id": "REQ-DOC-PDRY-1",
+        "idempotency_key": "REQ-DOC-PDRY-1",
+        "kind": "placement_slip",
+        "title": "读数确定须干燥的纸样·晚班安全入格联（进干燥格）",
+        "beat": 6,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-DRY-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "route": "clamp_calibrated_meter",
+        "decision": "dry_required",
+        "disposition": "done_placed_dry",
+        "disposition_label": "实办·确定须干燥，已签入干燥格",
+        "slip_no": "GL-晚班-0004",
+        "cell_id": "DRY-01",
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": null,
+        "match_id": "MATCH-6-4F42744B",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": {\"basis_id\": \"CAL-M007-PM-T4\", \"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}, \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"clamp_calibrated_meter\", \"meter_id\": \"YQ-M-007\", \"method\": \"standard_clamp\", \"note\": \"使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）\"}, \"decision_label\": \"区间整体越过干燥线，确定须干燥\", \"interval\": {\"explicit_upper_bound\": 14.7, \"half_width\": 0.1, \"high\": 14.7, \"interval_text\": \"[14.50, 14.70]（明写上界 U=14.70）\", \"low\": 14.5, \"value\": 14.6}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 4, \"meter_id\": \"YQ-M-007\", \"receipt_id\": \"RCP-B-04\", \"slice_id\": \"BP-S-021\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 14.6}, \"requested_route\": \"meter\", \"strip_title\": \"读数确定须干燥的纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 6,
+        "updated_tick": 6,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": {
+            "basis_id": "CAL-M007-PM-T4",
+            "calibration": {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M007-PM-T4",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+              "valid_from_tick": 4,
+              "valid_through_tick": 10
+            },
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "clamp_calibrated_meter",
+            "meter_id": "YQ-M-007",
+            "method": "standard_clamp",
+            "note": "使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）"
+          },
+          "decision_label": "区间整体越过干燥线，确定须干燥",
+          "interval": {
+            "explicit_upper_bound": 14.7,
+            "half_width": 0.1,
+            "high": 14.7,
+            "interval_text": "[14.50, 14.70]（明写上界 U=14.70）",
+            "low": 14.5,
+            "value": 14.6
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 4,
+              "meter_id": "YQ-M-007",
+              "receipt_id": "RCP-B-04",
+              "slice_id": "BP-S-021"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 14.6
+          },
+          "requested_route": "meter",
+          "strip_title": "读数确定须干燥的纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": {
+          "id": "PLACE-DOC-PDRY-1",
+          "order_id": "DOC-PDRY-1",
+          "slip_no": "GL-晚班-0004",
+          "strip_id": "P-DRY-01",
+          "cell_id": "DRY-01",
+          "cell_kind": "dry",
+          "beat": 6,
+          "observation": 14.6,
+          "interval_low": 14.5,
+          "interval_high": 14.7,
+          "signed_at": "2026-12-03 17:55:51"
+        }
+      },
+      {
+        "id": "DOC-PDRY-2",
+        "request_id": "REQ-DOC-PDRY-2",
+        "idempotency_key": "REQ-DOC-PDRY-2",
+        "kind": "placement_slip",
+        "title": "读数确定须干燥的纸样·晚班检件单（须干燥·待补位）",
+        "beat": 6,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-DRY-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "route": "clamp_calibrated_meter",
+        "decision": "dry_required",
+        "disposition": "awaiting_cell",
+        "disposition_label": "待补位·须入干燥格但干燥格正在使用",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": 2,
+        "match_id": "MATCH-6-2E6041D9",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": {\"basis_id\": \"CAL-M007-PM-T4\", \"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}, \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"clamp_calibrated_meter\", \"meter_id\": \"YQ-M-007\", \"method\": \"standard_clamp\", \"note\": \"使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）\"}, \"decision_label\": \"区间整体越过干燥线，确定须干燥\", \"interval\": {\"explicit_upper_bound\": 14.7, \"half_width\": 0.1, \"high\": 14.7, \"interval_text\": \"[14.50, 14.70]（明写上界 U=14.70）\", \"low\": 14.5, \"value\": 14.6}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 4, \"meter_id\": \"YQ-M-007\", \"receipt_id\": \"RCP-B-04\", \"slice_id\": \"BP-S-021\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 14.6}, \"requested_route\": \"meter\", \"strip_title\": \"读数确定须干燥的纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 6,
+        "updated_tick": 6,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": {
+            "basis_id": "CAL-M007-PM-T4",
+            "calibration": {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M007-PM-T4",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+              "valid_from_tick": 4,
+              "valid_through_tick": 10
+            },
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "clamp_calibrated_meter",
+            "meter_id": "YQ-M-007",
+            "method": "standard_clamp",
+            "note": "使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）"
+          },
+          "decision_label": "区间整体越过干燥线，确定须干燥",
+          "interval": {
+            "explicit_upper_bound": 14.7,
+            "half_width": 0.1,
+            "high": 14.7,
+            "interval_text": "[14.50, 14.70]（明写上界 U=14.70）",
+            "low": 14.5,
+            "value": 14.6
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 4,
+              "meter_id": "YQ-M-007",
+              "receipt_id": "RCP-B-04",
+              "slice_id": "BP-S-021"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 14.6
+          },
+          "requested_route": "meter",
+          "strip_title": "读数确定须干燥的纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PFAR-01",
+        "request_id": "REQ-DOC-PFAR-01",
+        "idempotency_key": "REQ-DOC-PFAR-01",
+        "kind": "placement_slip",
+        "title": "读数远离限值的纸样·晚班安全入格联（入常温）",
+        "beat": 6,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-FAR-01",
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "route": "clamp_calibrated_meter",
+        "decision": "normal",
+        "disposition": "done_placed_normal",
+        "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+        "slip_no": "GL-晚班-0003",
+        "cell_id": "NT-03",
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": null,
+        "match_id": "MATCH-6-17D147E4",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": {\"basis_id\": \"CAL-M007-PM-T4\", \"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}, \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"clamp_calibrated_meter\", \"meter_id\": \"YQ-M-007\", \"method\": \"standard_clamp\", \"note\": \"使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）\"}, \"decision_label\": \"区间完全处于安全带\", \"interval\": {\"explicit_upper_bound\": 7.5, \"half_width\": 0.1, \"high\": 7.5, \"interval_text\": \"[7.30, 7.50]（明写上界 U=7.50）\", \"low\": 7.3, \"value\": 7.4}, \"match_summary\": {\"mismatch_detail\": {\"claimed_pair\": {\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-022\"}, \"meter_history\": [{\"cabinet\": \"A\", \"delivered_tick\": 1, \"note\": \"早班甲柜随件实收回条\", \"receipt_id\": \"RCP-A-01\"}, {\"cabinet\": \"B\", \"delivered_tick\": 4, \"note\": \"乙柜晚班送达；同一仪器号 YQ-M-007 在甲柜 RCP-A-01 与本回条两次具名\", \"receipt_id\": \"RCP-B-04\"}], \"slice_actual_cabinets\": [\"B\"], \"slice_receipts\": [{\"cabinet\": \"B\", \"delivered_tick\": 5, \"receipt_id\": \"RCP-B-05\"}]}, \"note\": \"申报匹配 YQ-M-007+BP-S-022 无同条回条支撑；标片 BP-S-022 实际出现在 B 柜回条，不能照用原匹配；已按事实恢复两件同台：YQ-M-007 与 BP-S-021 同具名于回条 RCP-B-04（B柜）\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 4, \"meter_id\": \"YQ-M-007\", \"receipt_id\": \"RCP-B-04\", \"slice_id\": \"BP-S-021\"}, \"status\": \"mismatch_restored\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 7.4}, \"requested_route\": \"meter\", \"strip_title\": \"读数远离限值的纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 6,
+        "updated_tick": 6,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": {
+            "basis_id": "CAL-M007-PM-T4",
+            "calibration": {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M007-PM-T4",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+              "valid_from_tick": 4,
+              "valid_through_tick": 10
+            },
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "clamp_calibrated_meter",
+            "meter_id": "YQ-M-007",
+            "method": "standard_clamp",
+            "note": "使用 晚班当拍适用校准 CAL-M007-PM-T4（窄误差）"
+          },
+          "decision_label": "区间完全处于安全带",
+          "interval": {
+            "explicit_upper_bound": 7.5,
+            "half_width": 0.1,
+            "high": 7.5,
+            "interval_text": "[7.30, 7.50]（明写上界 U=7.50）",
+            "low": 7.3,
+            "value": 7.4
+          },
+          "match_summary": {
+            "mismatch_detail": {
+              "claimed_pair": {
+                "meter_id": "YQ-M-007",
+                "slice_id": "BP-S-022"
+              },
+              "meter_history": [
+                {
+                  "cabinet": "A",
+                  "delivered_tick": 1,
+                  "note": "早班甲柜随件实收回条",
+                  "receipt_id": "RCP-A-01"
+                },
+                {
+                  "cabinet": "B",
+                  "delivered_tick": 4,
+                  "note": "乙柜晚班送达；同一仪器号 YQ-M-007 在甲柜 RCP-A-01 与本回条两次具名",
+                  "receipt_id": "RCP-B-04"
+                }
+              ],
+              "slice_actual_cabinets": [
+                "B"
+              ],
+              "slice_receipts": [
+                {
+                  "cabinet": "B",
+                  "delivered_tick": 5,
+                  "receipt_id": "RCP-B-05"
+                }
+              ]
+            },
+            "note": "申报匹配 YQ-M-007+BP-S-022 无同条回条支撑；标片 BP-S-022 实际出现在 B 柜回条，不能照用原匹配；已按事实恢复两件同台：YQ-M-007 与 BP-S-021 同具名于回条 RCP-B-04（B柜）",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 4,
+              "meter_id": "YQ-M-007",
+              "receipt_id": "RCP-B-04",
+              "slice_id": "BP-S-021"
+            },
+            "status": "mismatch_restored"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 7.4
+          },
+          "requested_route": "meter",
+          "strip_title": "读数远离限值的纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": {
+          "id": "PLACE-DOC-PFAR-01",
+          "order_id": "DOC-PFAR-01",
+          "slip_no": "GL-晚班-0003",
+          "strip_id": "P-FAR-01",
+          "cell_id": "NT-03",
+          "cell_kind": "normal",
+          "beat": 6,
+          "observation": 7.4,
+          "interval_low": 7.3,
+          "interval_high": 7.5,
+          "signed_at": "2026-12-03 17:55:51"
+        }
+      },
+      {
+        "id": "DOC-CAL-M010",
+        "request_id": null,
+        "idempotency_key": null,
+        "kind": "calibration_job",
+        "title": "标准夹标定单：下一批新表 M-10",
+        "beat": 7,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": null,
+        "meter_id": "YQ-M-010",
+        "slice_id": null,
+        "route": "standard_clamp",
+        "decision": "calibrated",
+        "disposition": "done_calibrated",
+        "disposition_label": "实办·标准夹标定完成并占槽",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": null,
+        "slot_occupancy_id": "SLOTUSE-7-BF2A054F",
+        "todo_id": null,
+        "match_id": null,
+        "payload": "{\"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M010-PM-T7\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-7-BF2A054F\", \"valid_from_tick\": 7, \"valid_through_tick\": 10}, \"slot\": {\"beat\": 7, \"id\": \"SLOTUSE-7-BF2A054F\", \"occupant_id\": \"YQ-M-010\", \"occupant_kind\": \"meter_calibration\"}}",
+        "created_tick": 7,
+        "updated_tick": 7,
+        "payload_obj": {
+          "calibration": {
+            "clamp_id": "CLAMP-STD-01",
+            "error_bound": 0.1,
+            "id": "CAL-M010-PM-T7",
+            "method": "standard_clamp",
+            "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+            "shift": "晚班",
+            "slot_occupancy_id": "SLOTUSE-7-BF2A054F",
+            "valid_from_tick": 7,
+            "valid_through_tick": 10
+          },
+          "slot": {
+            "beat": 7,
+            "id": "SLOTUSE-7-BF2A054F",
+            "occupant_id": "YQ-M-010",
+            "occupant_kind": "meter_calibration"
+          }
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PNEW-1",
+        "request_id": "REQ-DOC-PNEW-1",
+        "idempotency_key": "REQ-DOC-PNEW-1",
+        "kind": "placement_slip",
+        "title": "下一批·不同仪器纸样（旧刻度表）·晚班检件单（欠检）",
+        "beat": 7,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-NEW-01",
+        "meter_id": "YQ-M-009",
+        "slice_id": "BP-S-031",
+        "route": "meter",
+        "decision": "no_calibration",
+        "disposition": "under_inspected",
+        "disposition_label": "欠检·无适用校准时不得发晚班安全入格联",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": 3,
+        "match_id": "MATCH-7-13996466",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": null, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台\", \"pair\": {\"authority_at_beat\": {\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"A\", \"delivered_tick\": 7, \"meter_id\": \"YQ-M-009\", \"receipt_id\": \"RCP-A-07\", \"slice_id\": \"BP-S-031\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 9.1}, \"reason\": \"表 YQ-M-009 最近校准 CAL-M009-AM 属于早班（有效期到第3拍），第7拍已是晚班，早班刻度对晚班不适用\", \"requested_route\": \"meter\", \"strip_title\": \"下一批·不同仪器纸样（旧刻度表）\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 7,
+        "updated_tick": 7,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": null,
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "durable_deactivation_receipt",
+                "basis_label": "已取得停用旧代的持久回执",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "durable_deactivation_receipt",
+                "basis_label": "已取得停用旧代的持久回执",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "A",
+              "delivered_tick": 7,
+              "meter_id": "YQ-M-009",
+              "receipt_id": "RCP-A-07",
+              "slice_id": "BP-S-031"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 9.1
+          },
+          "reason": "表 YQ-M-009 最近校准 CAL-M009-AM 属于早班（有效期到第3拍），第7拍已是晚班，早班刻度对晚班不适用",
+          "requested_route": "meter",
+          "strip_title": "下一批·不同仪器纸样（旧刻度表）",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PNEW-2",
+        "request_id": "REQ-DOC-PNEW-2",
+        "idempotency_key": "REQ-DOC-PNEW-2",
+        "kind": "placement_slip",
+        "title": "下一批·宽区间近线纸样·晚班检件单（跨线补测）",
+        "beat": 7,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-NEW-02",
+        "meter_id": "YQ-M-009",
+        "slice_id": "BP-S-031",
+        "route": "reference_slice_interval",
+        "decision": "crosses_boundary",
+        "disposition": "retest_required",
+        "disposition_label": "补测·区间刚好跨安全边界",
+        "slip_no": null,
+        "cell_id": null,
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": 4,
+        "match_id": "MATCH-7-2B1DAD69",
+        "payload": "{\"allowed_error\": 0.8, \"basis\": {\"basis_id\": \"VR-S031\", \"error_bound\": 0.55, \"half_width\": 0.55, \"kind\": \"reference_slice_interval\", \"method\": \"reference_slice_interval\", \"note\": \"同地用已验参考标片与当前同拍观测给出较宽区间，上界明写；不占校准槽\", \"slice_id\": \"BP-S-031\", \"verification\": {\"error_bound\": 0.2, \"id\": \"VR-S031\", \"note\": \"已验参考标片，可用于同地同拍宽区间\", \"shift\": \"早班\"}}, \"decision_label\": \"区间刚好跨安全边界\", \"interval\": {\"explicit_upper_bound\": 12.25, \"half_width\": 0.55, \"high\": 12.25, \"interval_text\": \"[11.15, 12.25]（明写上界 U=12.25）\", \"low\": 11.15, \"value\": 11.7}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台\", \"pair\": {\"authority_at_beat\": {\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"A\", \"delivered_tick\": 7, \"meter_id\": \"YQ-M-009\", \"receipt_id\": \"RCP-A-07\", \"slice_id\": \"BP-S-031\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 11.7}, \"requested_route\": \"reference\", \"strip_title\": \"下一批·宽区间近线纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 7,
+        "updated_tick": 7,
+        "payload_obj": {
+          "allowed_error": 0.8,
+          "basis": {
+            "basis_id": "VR-S031",
+            "error_bound": 0.55,
+            "half_width": 0.55,
+            "kind": "reference_slice_interval",
+            "method": "reference_slice_interval",
+            "note": "同地用已验参考标片与当前同拍观测给出较宽区间，上界明写；不占校准槽",
+            "slice_id": "BP-S-031",
+            "verification": {
+              "error_bound": 0.2,
+              "id": "VR-S031",
+              "note": "已验参考标片，可用于同地同拍宽区间",
+              "shift": "早班"
+            }
+          },
+          "decision_label": "区间刚好跨安全边界",
+          "interval": {
+            "explicit_upper_bound": 12.25,
+            "half_width": 0.55,
+            "high": 12.25,
+            "interval_text": "[11.15, 12.25]（明写上界 U=12.25）",
+            "low": 11.15,
+            "value": 11.7
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "durable_deactivation_receipt",
+                "basis_label": "已取得停用旧代的持久回执",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "durable_deactivation_receipt",
+                "basis_label": "已取得停用旧代的持久回执",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "A",
+              "delivered_tick": 7,
+              "meter_id": "YQ-M-009",
+              "receipt_id": "RCP-A-07",
+              "slice_id": "BP-S-031"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 11.7
+          },
+          "requested_route": "reference",
+          "strip_title": "下一批·宽区间近线纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": null
+      },
+      {
+        "id": "DOC-PNEW-3",
+        "request_id": "REQ-DOC-PNEW-3",
+        "idempotency_key": "REQ-DOC-PNEW-3",
+        "kind": "placement_slip",
+        "title": "下一批·新表远读纸样·晚班安全入格联（入常温）",
+        "beat": 7,
+        "shift": "晚班",
+        "bench_id": "BENCH-01",
+        "strip_id": "P-NEW-03",
+        "meter_id": "YQ-M-010",
+        "slice_id": "BP-S-041",
+        "route": "clamp_calibrated_meter",
+        "decision": "normal",
+        "disposition": "done_placed_normal",
+        "disposition_label": "实办·安全区间在安全带内，已签入常温格",
+        "slip_no": "GL-晚班-0005",
+        "cell_id": "NT-04",
+        "booking_id": null,
+        "slot_occupancy_id": null,
+        "todo_id": null,
+        "match_id": "MATCH-7-2658923B",
+        "payload": "{\"allowed_error\": 0.5, \"basis\": {\"basis_id\": \"CAL-M010-PM-T7\", \"calibration\": {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M010-PM-T7\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-7-BF2A054F\", \"valid_from_tick\": 7, \"valid_through_tick\": 10}, \"error_bound\": 0.1, \"half_width\": 0.1, \"kind\": \"clamp_calibrated_meter\", \"meter_id\": \"YQ-M-010\", \"method\": \"standard_clamp\", \"note\": \"使用 晚班当拍适用校准 CAL-M010-PM-T7（窄误差）\"}, \"decision_label\": \"区间完全处于安全带\", \"interval\": {\"explicit_upper_bound\": 10.3, \"half_width\": 0.1, \"high\": 10.3, \"interval_text\": \"[10.10, 10.30]（明写上界 U=10.30）\", \"low\": 10.1, \"value\": 10.2}, \"match_summary\": {\"mismatch_detail\": null, \"note\": \"按最新同条回条 RCP-B-07（B柜，第7拍）确认 YQ-M-010 与 BP-S-041 同到 BENCH-01\", \"pair\": {\"authority_at_beat\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"authority_at_delivery\": {\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}, \"bench_id\": \"BENCH-01\", \"cabinet\": \"B\", \"delivered_tick\": 7, \"meter_id\": \"YQ-M-010\", \"receipt_id\": \"RCP-B-07\", \"slice_id\": \"BP-S-041\"}, \"status\": \"valid\"}, \"observation\": {\"source\": \"本地检件入口·当次模拟观测\", \"unit\": \"演练刻度\", \"value\": 10.2}, \"requested_route\": \"meter\", \"strip_title\": \"下一批·新表远读纸样\", \"thresholds\": {\"dry_line\": 13.0, \"safe_upper\": 12.0}}",
+        "created_tick": 7,
+        "updated_tick": 7,
+        "payload_obj": {
+          "allowed_error": 0.5,
+          "basis": {
+            "basis_id": "CAL-M010-PM-T7",
+            "calibration": {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M010-PM-T7",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-7-BF2A054F",
+              "valid_from_tick": 7,
+              "valid_through_tick": 10
+            },
+            "error_bound": 0.1,
+            "half_width": 0.1,
+            "kind": "clamp_calibrated_meter",
+            "meter_id": "YQ-M-010",
+            "method": "standard_clamp",
+            "note": "使用 晚班当拍适用校准 CAL-M010-PM-T7（窄误差）"
+          },
+          "decision_label": "区间完全处于安全带",
+          "interval": {
+            "explicit_upper_bound": 10.3,
+            "half_width": 0.1,
+            "high": 10.3,
+            "interval_text": "[10.10, 10.30]（明写上界 U=10.30）",
+            "low": 10.1,
+            "value": 10.2
+          },
+          "match_summary": {
+            "mismatch_detail": null,
+            "note": "按最新同条回条 RCP-B-07（B柜，第7拍）确认 YQ-M-010 与 BP-S-041 同到 BENCH-01",
+            "pair": {
+              "authority_at_beat": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "authority_at_delivery": {
+                "basis": "trusted_lease_expiry",
+                "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+                "generation": 2,
+                "station": "new-station"
+              },
+              "bench_id": "BENCH-01",
+              "cabinet": "B",
+              "delivered_tick": 7,
+              "meter_id": "YQ-M-010",
+              "receipt_id": "RCP-B-07",
+              "slice_id": "BP-S-041"
+            },
+            "status": "valid"
+          },
+          "observation": {
+            "source": "本地检件入口·当次模拟观测",
+            "unit": "演练刻度",
+            "value": 10.2
+          },
+          "requested_route": "meter",
+          "strip_title": "下一批·新表远读纸样",
+          "thresholds": {
+            "dry_line": 13.0,
+            "safe_upper": 12.0
+          }
+        },
+        "placement": {
+          "id": "PLACE-DOC-PNEW-3",
+          "order_id": "DOC-PNEW-3",
+          "slip_no": "GL-晚班-0005",
+          "strip_id": "P-NEW-03",
+          "cell_id": "NT-04",
+          "cell_kind": "normal",
+          "beat": 7,
+          "observation": 10.2,
+          "interval_low": 10.1,
+          "interval_high": 10.3,
+          "signed_at": "2026-12-03 17:55:51"
+        }
+      }
+    ],
+    "bookings": [
+      {
+        "id": "BK-CLAMP-PBOOK",
+        "strip_id": "P-BOOKED-01",
+        "bench_id": "BENCH-01",
+        "beat": 5,
+        "kind": "clamp_verify",
+        "status": "completed",
+        "original_beat": 4,
+        "postpone_reason": "唯一校准槽第4拍由实收转柜表 YQ-M-007 的标准夹重新标定占用一拍",
+        "payload": "{\"appointed_for\": \"晚班第1拍标准夹验证\", \"postponements\": [{\"from_beat\": 4, \"reason\": \"唯一校准槽第4拍由实收转柜表 YQ-M-007 的标准夹重新标定占用一拍\", \"to_beat\": 5}]}",
+        "created_tick": 3,
+        "updated_tick": 5
+      }
+    ],
+    "todos": [
+      {
+        "id": 1,
+        "scope": "booking",
+        "ref_id": "BK-CLAMP-PBOOK",
+        "kind": "clamp_booking_postponed",
+        "detail": "约用标准夹的纸样 P-BOOKED-01 因第4拍唯一校准槽被实收湿度计标定占用，顺延至第5拍：唯一校准槽第4拍由实收转柜表 YQ-M-007 的标准夹重新标定占用一拍",
+        "status": "resolved",
+        "created_beat": 4,
+        "resolved_beat": 5
+      },
+      {
+        "id": 2,
+        "scope": "order",
+        "ref_id": "DOC-PDRY-2",
+        "kind": "drying_cell_pending",
+        "detail": "纸样 P-DRY-01 同次读数 14.6 的区间 [14.50, 14.70]（明写上界 U=14.70） 整体高于干燥线 13.0，确定须干燥；但干燥格正在使用，登记待补位",
+        "status": "open",
+        "created_beat": 6,
+        "resolved_beat": null
+      },
+      {
+        "id": 3,
+        "scope": "order",
+        "ref_id": "DOC-PNEW-1",
+        "kind": "missing_applicable_calibration",
+        "detail": "纸样 P-NEW-01 第7拍（晚班）无适用校准：表 YQ-M-009 最近校准 CAL-M009-AM 属于早班（有效期到第3拍），第7拍已是晚班，早班刻度对晚班不适用；早班读数/刻度不得直接发晚班安全入格联，须标定或用已验标片重建区间",
+        "status": "open",
+        "created_beat": 7,
+        "resolved_beat": null
+      },
+      {
+        "id": 4,
+        "scope": "order",
+        "ref_id": "DOC-PNEW-2",
+        "kind": "retest_cross_boundary",
+        "detail": "纸样 P-NEW-02 观测 11.7 的区间 [11.15, 12.25]（明写上界 U=12.25） 刚好跨安全上界 12.0，按规则留待补测，不发入格联",
+        "status": "open",
+        "created_beat": 7,
+        "resolved_beat": null
+      }
+    ],
+    "matches": [
+      {
+        "id": "MATCH-1-AAC91E4C",
+        "bench_id": "BENCH-01",
+        "beat": 1,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-011",
+        "cabinet": "A",
+        "receipt_id": "RCP-A-01",
+        "status": "valid",
+        "claimed": "{\"meter_id\": null, \"slice_id\": null}",
+        "authority": "{\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "按最新同条回条 RCP-A-01（A柜，第1拍）确认 YQ-M-007 与 BP-S-011 同到 BENCH-01",
+        "created_tick": 1,
+        "claimed_obj": {
+          "meter_id": null,
+          "slice_id": null
+        },
+        "authority_obj": {
+          "basis": "durable_deactivation_receipt",
+          "basis_label": "已取得停用旧代的持久回执",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-4-38ED7089",
+        "bench_id": "BENCH-01",
+        "beat": 4,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": null}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "按最新同条回条 RCP-B-04（B柜，第4拍）确认 YQ-M-007 与 BP-S-021 同到 BENCH-01",
+        "created_tick": 4,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": null
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-4-92863459",
+        "bench_id": "BENCH-01",
+        "beat": 4,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-021\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+        "created_tick": 4,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-021"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-5-95DC31B6",
+        "bench_id": "BENCH-01",
+        "beat": 5,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-021\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+        "created_tick": 5,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-021"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-6-17D147E4",
+        "bench_id": "BENCH-01",
+        "beat": 6,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "mismatch_restored",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-022\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "申报匹配 YQ-M-007+BP-S-022 无同条回条支撑；标片 BP-S-022 实际出现在 B 柜回条，不能照用原匹配；已按事实恢复两件同台：YQ-M-007 与 BP-S-021 同具名于回条 RCP-B-04（B柜）",
+        "created_tick": 6,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-022"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-6-2E6041D9",
+        "bench_id": "BENCH-01",
+        "beat": 6,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-021\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+        "created_tick": 6,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-021"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-6-4F42744B",
+        "bench_id": "BENCH-01",
+        "beat": 6,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-021\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-B-04（B柜，第4拍送达）同条具名 YQ-M-007 与 BP-S-021，确到同一检查台；该表在多张回条出现，属已转柜表，取最新实际回条",
+        "created_tick": 6,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-021"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-6-CBD9533D",
+        "bench_id": "BENCH-01",
+        "beat": 6,
+        "meter_id": "YQ-M-007",
+        "slice_id": "BP-S-021",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-04",
+        "status": "mismatch_restored",
+        "claimed": "{\"meter_id\": \"YQ-M-007\", \"slice_id\": \"BP-S-022\"}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "申报匹配 YQ-M-007+BP-S-022 无同条回条支撑；标片 BP-S-022 实际出现在 B 柜回条，不能照用原匹配；已按事实恢复两件同台：YQ-M-007 与 BP-S-021 同具名于回条 RCP-B-04（B柜）",
+        "created_tick": 6,
+        "claimed_obj": {
+          "meter_id": "YQ-M-007",
+          "slice_id": "BP-S-022"
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-7-13996466",
+        "bench_id": "BENCH-01",
+        "beat": 7,
+        "meter_id": "YQ-M-009",
+        "slice_id": "BP-S-031",
+        "cabinet": "A",
+        "receipt_id": "RCP-A-07",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-009\", \"slice_id\": \"BP-S-031\"}",
+        "authority": "{\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台",
+        "created_tick": 7,
+        "claimed_obj": {
+          "meter_id": "YQ-M-009",
+          "slice_id": "BP-S-031"
+        },
+        "authority_obj": {
+          "basis": "durable_deactivation_receipt",
+          "basis_label": "已取得停用旧代的持久回执",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-7-2658923B",
+        "bench_id": "BENCH-01",
+        "beat": 7,
+        "meter_id": "YQ-M-010",
+        "slice_id": "BP-S-041",
+        "cabinet": "B",
+        "receipt_id": "RCP-B-07",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-010\", \"slice_id\": null}",
+        "authority": "{\"basis\": \"trusted_lease_expiry\", \"basis_label\": \"旧租约已按可信班次到期，由代次围栏交回新代\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "按最新同条回条 RCP-B-07（B柜，第7拍）确认 YQ-M-010 与 BP-S-041 同到 BENCH-01",
+        "created_tick": 7,
+        "claimed_obj": {
+          "meter_id": "YQ-M-010",
+          "slice_id": null
+        },
+        "authority_obj": {
+          "basis": "trusted_lease_expiry",
+          "basis_label": "旧租约已按可信班次到期，由代次围栏交回新代",
+          "generation": 2,
+          "station": "new-station"
+        }
+      },
+      {
+        "id": "MATCH-7-2B1DAD69",
+        "bench_id": "BENCH-01",
+        "beat": 7,
+        "meter_id": "YQ-M-009",
+        "slice_id": "BP-S-031",
+        "cabinet": "A",
+        "receipt_id": "RCP-A-07",
+        "status": "valid",
+        "claimed": "{\"meter_id\": \"YQ-M-009\", \"slice_id\": \"BP-S-031\"}",
+        "authority": "{\"basis\": \"durable_deactivation_receipt\", \"basis_label\": \"已取得停用旧代的持久回执\", \"generation\": 2, \"station\": \"new-station\"}",
+        "note": "回条 RCP-A-07（A柜，第7拍送达）同条具名 YQ-M-009 与 BP-S-031，确到同一检查台",
+        "created_tick": 7,
+        "claimed_obj": {
+          "meter_id": "YQ-M-009",
+          "slice_id": "BP-S-031"
+        },
+        "authority_obj": {
+          "basis": "durable_deactivation_receipt",
+          "basis_label": "已取得停用旧代的持久回执",
+          "generation": 2,
+          "station": "new-station"
+        }
+      }
+    ],
+    "cells": [
+      {
+        "id": "DRY-01",
+        "kind": "dry",
+        "label": "干燥格 01",
+        "status": "in_use",
+        "order_id": "DOC-PDRY-1",
+        "updated_tick": 6
+      },
+      {
+        "id": "NT-01",
+        "kind": "normal",
+        "label": "常温格 01",
+        "status": "in_use",
+        "order_id": "DOC-PNEAR-01",
+        "updated_tick": 4
+      },
+      {
+        "id": "NT-02",
+        "kind": "normal",
+        "label": "常温格 02",
+        "status": "in_use",
+        "order_id": "DOC-PBOOK-5",
+        "updated_tick": 5
+      },
+      {
+        "id": "NT-03",
+        "kind": "normal",
+        "label": "常温格 03",
+        "status": "in_use",
+        "order_id": "DOC-PFAR-01",
+        "updated_tick": 6
+      },
+      {
+        "id": "NT-04",
+        "kind": "normal",
+        "label": "常温格 04",
+        "status": "in_use",
+        "order_id": "DOC-PNEW-3",
+        "updated_tick": 7
+      }
+    ],
+    "instruments": [
+      {
+        "id": "BP-S-011",
+        "kind": "slice",
+        "name": "随件标片 S-11（早班同条）",
+        "current_calibration_id": null,
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [], \"instrument_no\": \"BP-S-011\", \"interval_halfwidth\": 0.55, \"placement_conditions\": \"避光密封、与检查台同地、不得跨台借用\", \"prior_calibration\": null, \"reference\": {\"unit\": \"演练湿度刻度\", \"value\": 50.0}, \"verification\": {\"error_bound\": 0.2, \"id\": \"VR-S011-AM\", \"note\": \"已验参考标片，可用于同地同拍宽区间\", \"shift\": \"早班\"}, \"verified\": true}",
+        "registered_tick": 0,
+        "updated_tick": 0,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [],
+          "instrument_no": "BP-S-011",
+          "interval_halfwidth": 0.55,
+          "placement_conditions": "避光密封、与检查台同地、不得跨台借用",
+          "prior_calibration": null,
+          "reference": {
+            "unit": "演练湿度刻度",
+            "value": 50.0
+          },
+          "verification": {
+            "error_bound": 0.2,
+            "id": "VR-S011-AM",
+            "note": "已验参考标片，可用于同地同拍宽区间",
+            "shift": "早班"
+          },
+          "verified": true
+        }
+      },
+      {
+        "id": "BP-S-021",
+        "kind": "slice",
+        "name": "随件参考标片 S-21（已验）",
+        "current_calibration_id": null,
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [], \"instrument_no\": \"BP-S-021\", \"interval_halfwidth\": 0.55, \"placement_conditions\": \"避光密封、与检查台同地、不得跨台借用\", \"prior_calibration\": null, \"reference\": {\"unit\": \"演练湿度刻度\", \"value\": 50.0}, \"verification\": {\"error_bound\": 0.2, \"id\": \"VR-S021\", \"note\": \"已验参考标片，可用于同地同拍宽区间\", \"shift\": \"早班\"}, \"verified\": true}",
+        "registered_tick": 0,
+        "updated_tick": 0,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [],
+          "instrument_no": "BP-S-021",
+          "interval_halfwidth": 0.55,
+          "placement_conditions": "避光密封、与检查台同地、不得跨台借用",
+          "prior_calibration": null,
+          "reference": {
+            "unit": "演练湿度刻度",
+            "value": 50.0
+          },
+          "verification": {
+            "error_bound": 0.2,
+            "id": "VR-S021",
+            "note": "已验参考标片，可用于同地同拍宽区间",
+            "shift": "早班"
+          },
+          "verified": true
+        }
+      },
+      {
+        "id": "BP-S-022",
+        "kind": "slice",
+        "name": "随件标片 S-22（回执另有柜）",
+        "current_calibration_id": null,
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [], \"instrument_no\": \"BP-S-022\", \"interval_halfwidth\": 0.55, \"placement_conditions\": \"避光密封、与检查台同地、不得跨台借用\", \"prior_calibration\": null, \"reference\": {\"unit\": \"演练湿度刻度\", \"value\": 50.0}, \"verification\": {\"error_bound\": 0.2, \"id\": \"VR-S022\", \"note\": \"已验参考标片，可用于同地同拍宽区间\", \"shift\": \"早班\"}, \"verified\": true}",
+        "registered_tick": 0,
+        "updated_tick": 0,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [],
+          "instrument_no": "BP-S-022",
+          "interval_halfwidth": 0.55,
+          "placement_conditions": "避光密封、与检查台同地、不得跨台借用",
+          "prior_calibration": null,
+          "reference": {
+            "unit": "演练湿度刻度",
+            "value": 50.0
+          },
+          "verification": {
+            "error_bound": 0.2,
+            "id": "VR-S022",
+            "note": "已验参考标片，可用于同地同拍宽区间",
+            "shift": "早班"
+          },
+          "verified": true
+        }
+      },
+      {
+        "id": "BP-S-031",
+        "kind": "slice",
+        "name": "下一批随件参考标片 S-31（已验）",
+        "current_calibration_id": null,
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [], \"instrument_no\": \"BP-S-031\", \"interval_halfwidth\": 0.55, \"placement_conditions\": \"避光密封、与检查台同地、不得跨台借用\", \"prior_calibration\": null, \"reference\": {\"unit\": \"演练湿度刻度\", \"value\": 50.0}, \"verification\": {\"error_bound\": 0.2, \"id\": \"VR-S031\", \"note\": \"已验参考标片，可用于同地同拍宽区间\", \"shift\": \"早班\"}, \"verified\": true}",
+        "registered_tick": 0,
+        "updated_tick": 0,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [],
+          "instrument_no": "BP-S-031",
+          "interval_halfwidth": 0.55,
+          "placement_conditions": "避光密封、与检查台同地、不得跨台借用",
+          "prior_calibration": null,
+          "reference": {
+            "unit": "演练湿度刻度",
+            "value": 50.0
+          },
+          "verification": {
+            "error_bound": 0.2,
+            "id": "VR-S031",
+            "note": "已验参考标片，可用于同地同拍宽区间",
+            "shift": "早班"
+          },
+          "verified": true
+        }
+      },
+      {
+        "id": "YQ-M-007",
+        "kind": "meter",
+        "name": "小型模拟湿度计 M-07",
+        "current_calibration_id": "CAL-M007-PM-T4",
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [{\"error_bound\": 0.15, \"id\": \"CAL-M007-AM\", \"method\": \"standard_clamp\", \"note\": \"早班随甲柜到台时用标准夹标定的早班刻度\", \"shift\": \"早班\", \"valid_from_tick\": 0, \"valid_through_tick\": 3}, {\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M007-PM-T4\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-4-CEDA7B98\", \"valid_from_tick\": 4, \"valid_through_tick\": 10}], \"instrument_no\": \"YQ-M-007\", \"interval_halfwidth\": null, \"placement_conditions\": \"常温20–25℃、演练湿度40–60刻度、平放防震、随柜转运后重新确认\", \"prior_calibration\": {\"error_bound\": 0.15, \"id\": \"CAL-M007-AM\", \"method\": \"standard_clamp\", \"note\": \"早班随甲柜到台时用标准夹标定的早班刻度\", \"shift\": \"早班\", \"valid_from_tick\": 0, \"valid_through_tick\": 3}, \"reference\": null, \"verification\": null, \"verified\": false}",
+        "registered_tick": 0,
+        "updated_tick": 4,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [
+            {
+              "error_bound": 0.15,
+              "id": "CAL-M007-AM",
+              "method": "standard_clamp",
+              "note": "早班随甲柜到台时用标准夹标定的早班刻度",
+              "shift": "早班",
+              "valid_from_tick": 0,
+              "valid_through_tick": 3
+            },
+            {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M007-PM-T4",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-4-CEDA7B98",
+              "valid_from_tick": 4,
+              "valid_through_tick": 10
+            }
+          ],
+          "instrument_no": "YQ-M-007",
+          "interval_halfwidth": null,
+          "placement_conditions": "常温20–25℃、演练湿度40–60刻度、平放防震、随柜转运后重新确认",
+          "prior_calibration": {
+            "error_bound": 0.15,
+            "id": "CAL-M007-AM",
+            "method": "standard_clamp",
+            "note": "早班随甲柜到台时用标准夹标定的早班刻度",
+            "shift": "早班",
+            "valid_from_tick": 0,
+            "valid_through_tick": 3
+          },
+          "reference": null,
+          "verification": null,
+          "verified": false
+        }
+      },
+      {
+        "id": "YQ-M-009",
+        "kind": "meter",
+        "name": "小型模拟湿度计 M-09（下一批）",
+        "current_calibration_id": "CAL-M009-AM",
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [{\"error_bound\": 0.18, \"id\": \"CAL-M009-AM\", \"method\": \"standard_clamp\", \"note\": \"只有早班刻度\", \"shift\": \"早班\", \"valid_from_tick\": 0, \"valid_through_tick\": 3}], \"instrument_no\": \"YQ-M-009\", \"interval_halfwidth\": null, \"placement_conditions\": \"常温平放\", \"prior_calibration\": {\"error_bound\": 0.18, \"id\": \"CAL-M009-AM\", \"method\": \"standard_clamp\", \"note\": \"只有早班刻度\", \"shift\": \"早班\", \"valid_from_tick\": 0, \"valid_through_tick\": 3}, \"reference\": null, \"verification\": null, \"verified\": false}",
+        "registered_tick": 0,
+        "updated_tick": 0,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [
+            {
+              "error_bound": 0.18,
+              "id": "CAL-M009-AM",
+              "method": "standard_clamp",
+              "note": "只有早班刻度",
+              "shift": "早班",
+              "valid_from_tick": 0,
+              "valid_through_tick": 3
+            }
+          ],
+          "instrument_no": "YQ-M-009",
+          "interval_halfwidth": null,
+          "placement_conditions": "常温平放",
+          "prior_calibration": {
+            "error_bound": 0.18,
+            "id": "CAL-M009-AM",
+            "method": "standard_clamp",
+            "note": "只有早班刻度",
+            "shift": "早班",
+            "valid_from_tick": 0,
+            "valid_through_tick": 3
+          },
+          "reference": null,
+          "verification": null,
+          "verified": false
+        }
+      },
+      {
+        "id": "YQ-M-010",
+        "kind": "meter",
+        "name": "小型模拟湿度计 M-10（下一批新到）",
+        "current_calibration_id": "CAL-M010-PM-T7",
+        "payload": "{\"allowed_locations\": [\"BENCH-01\"], \"calibrations\": [{\"clamp_id\": \"CLAMP-STD-01\", \"error_bound\": 0.1, \"id\": \"CAL-M010-PM-T7\", \"method\": \"standard_clamp\", \"note\": \"晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用\", \"shift\": \"晚班\", \"slot_occupancy_id\": \"SLOTUSE-7-BF2A054F\", \"valid_from_tick\": 7, \"valid_through_tick\": 10}], \"instrument_no\": \"YQ-M-010\", \"interval_halfwidth\": null, \"placement_conditions\": \"随乙柜第7拍送达\", \"prior_calibration\": null, \"reference\": null, \"verification\": null, \"verified\": false}",
+        "registered_tick": 7,
+        "updated_tick": 7,
+        "info": {
+          "allowed_locations": [
+            "BENCH-01"
+          ],
+          "calibrations": [
+            {
+              "clamp_id": "CLAMP-STD-01",
+              "error_bound": 0.1,
+              "id": "CAL-M010-PM-T7",
+              "method": "standard_clamp",
+              "note": "晚班当拍用台内标准夹重新标定实收湿度计；早班刻度不沿用",
+              "shift": "晚班",
+              "slot_occupancy_id": "SLOTUSE-7-BF2A054F",
+              "valid_from_tick": 7,
+              "valid_through_tick": 10
+            }
+          ],
+          "instrument_no": "YQ-M-010",
+          "interval_halfwidth": null,
+          "placement_conditions": "随乙柜第7拍送达",
+          "prior_calibration": null,
+          "reference": null,
+          "verification": null,
+          "verified": false
+        }
+      }
+    ],
+    "receipts": [
+      {
+        "id": "RCP-A-01",
+        "cabinet": "A",
+        "delivered_tick": 1,
+        "accepted": 1,
+        "bench_id": "BENCH-01",
+        "items": "[{\"instrument_no\": \"YQ-M-007\", \"kind\": \"meter\", \"name\": \"小型模拟湿度计 M-07\"}, {\"instrument_no\": \"BP-S-011\", \"kind\": \"slice\", \"name\": \"随件标片 S-11\"}]",
+        "note": "早班甲柜随件实收回条",
+        "created_tick": 1,
+        "items_obj": [
+          {
+            "instrument_no": "YQ-M-007",
+            "kind": "meter",
+            "name": "小型模拟湿度计 M-07"
+          },
+          {
+            "instrument_no": "BP-S-011",
+            "kind": "slice",
+            "name": "随件标片 S-11"
+          }
+        ]
+      },
+      {
+        "id": "RCP-B-04",
+        "cabinet": "B",
+        "delivered_tick": 4,
+        "accepted": 1,
+        "bench_id": "BENCH-01",
+        "items": "[{\"instrument_no\": \"YQ-M-007\", \"kind\": \"meter\", \"name\": \"小型模拟湿度计 M-07（转柜）\"}, {\"instrument_no\": \"BP-S-021\", \"kind\": \"slice\", \"name\": \"已验参考标片 S-21\"}]",
+        "note": "乙柜晚班送达；同一仪器号 YQ-M-007 在甲柜 RCP-A-01 与本回条两次具名",
+        "created_tick": 4,
+        "items_obj": [
+          {
+            "instrument_no": "YQ-M-007",
+            "kind": "meter",
+            "name": "小型模拟湿度计 M-07（转柜）"
+          },
+          {
+            "instrument_no": "BP-S-021",
+            "kind": "slice",
+            "name": "已验参考标片 S-21"
+          }
+        ]
+      },
+      {
+        "id": "RCP-B-05",
+        "cabinet": "B",
+        "delivered_tick": 5,
+        "accepted": 1,
+        "bench_id": "BENCH-01",
+        "items": "[{\"instrument_no\": \"BP-S-022\", \"kind\": \"slice\", \"name\": \"随件标片 S-22\"}, {\"instrument_no\": \"YQ-M-008\", \"kind\": \"meter\", \"name\": \"小型模拟湿度计 M-08\"}]",
+        "note": "题面突变事实：回执里标片 S-22 实际上进了另一柜（乙柜），不是原申报同台的那份",
+        "created_tick": 5,
+        "items_obj": [
+          {
+            "instrument_no": "BP-S-022",
+            "kind": "slice",
+            "name": "随件标片 S-22"
+          },
+          {
+            "instrument_no": "YQ-M-008",
+            "kind": "meter",
+            "name": "小型模拟湿度计 M-08"
+          }
+        ]
+      },
+      {
+        "id": "RCP-A-07",
+        "cabinet": "A",
+        "delivered_tick": 7,
+        "accepted": 1,
+        "bench_id": "BENCH-01",
+        "items": "[{\"instrument_no\": \"YQ-M-009\", \"kind\": \"meter\", \"name\": \"小型模拟湿度计 M-09\"}, {\"instrument_no\": \"BP-S-031\", \"kind\": \"slice\", \"name\": \"已验参考标片 S-31\"}]",
+        "note": "下一批不同仪器",
+        "created_tick": 7,
+        "items_obj": [
+          {
+            "instrument_no": "YQ-M-009",
+            "kind": "meter",
+            "name": "小型模拟湿度计 M-09"
+          },
+          {
+            "instrument_no": "BP-S-031",
+            "kind": "slice",
+            "name": "已验参考标片 S-31"
+          }
+        ]
+      },
+      {
+        "id": "RCP-B-07",
+        "cabinet": "B",
+        "delivered_tick": 7,
+        "accepted": 1,
+        "bench_id": "BENCH-01",
+        "items": "[{\"instrument_no\": \"YQ-M-010\", \"kind\": \"meter\", \"name\": \"小型模拟湿度计 M-10\"}, {\"instrument_no\": \"BP-S-041\", \"kind\": \"slice\", \"name\": \"随件标片 S-41\"}]",
+        "note": "下一批新到表",
+        "created_tick": 7,
+        "items_obj": [
+          {
+            "instrument_no": "YQ-M-010",
+            "kind": "meter",
+            "name": "小型模拟湿度计 M-10"
+          },
+          {
+            "instrument_no": "BP-S-041",
+            "kind": "slice",
+            "name": "随件标片 S-41"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "checks_total": 51,
+    "checks_passed": 51,
+    "orders": 11,
+    "placements": 5,
+    "slot_occupancies": 3,
+    "matches": 11,
+    "open_todos": 3,
+    "cells": 5,
+    "instruments": 7,
+    "receipts": 5
+  },
+  "route_chosen": "standard_clamp",
+  "answer_to_question": "不能沿用早班刻度：晚班无当拍适用校准则记欠检，不得凭早班读数发晚班安全入格联；本次选标准夹路线为重收表 M-07 当拍重标，近边界纸样凭窄区间入格。",
+  "db_path": "/workspace/handback-drill.db",
+  "reopen_check": {
+    "orders": 11,
+    "placements": 5,
+    "slot_occupancy": 3,
+    "ok": true
+  }
+}
